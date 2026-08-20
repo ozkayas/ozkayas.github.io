@@ -3,256 +3,270 @@
 
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Suat Ozkaya</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suat Ozkaya - Senior Mobile Engineer</title>
+  <meta name="description" content="Senior Mobile Engineer with 5+ years of Flutter & native mobile experience, PMP® certified leader specializing in Clean Architecture, AI-assisted engineering, and scalable systems.">
 
   <!-- Favicons -->
-  <!-- <link href="assets/img/favicon.png" rel="icon"> -->
   <link href="assets/img/favicon-32x32.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            accent: '#0277bd',
+          }
+        }
+      }
+    }
+  </script>
 
-  <!-- Main CSS File -->
+  <!-- Custom CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body class="index-page">
+<body class="font-sans text-slate-700 bg-white antialiased">
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/60 transition-shadow duration-300">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="text-lg font-semibold text-slate-900 tracking-tight">Suat Ozkaya</a>
 
-    <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
-    </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Suat Ozkaya</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://x.com/suat_tw" class="twitter" target="_blank"><i class="bi bi-twitter-x"></i></a>
-      <a href="https://www.linkedin.com/in/sozkaya/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-      <a href="https://github.com/ozkayas" class="github" target="_blank"><i class="bi bi-github"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#about" class="active"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#experience"><i class="bi bi-file-earmark-text navicon"></i> Experience</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#interests"><i class="bi bi-heart navicon"></i> Interests</a></li>
-      </ul>
-    </nav>
-
-  </header>
-
-  <main class="main">
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-      <div class="container">
-        <div class="section-title">
-          <h2>About</h2>
+        <!-- Desktop nav -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#about" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="About" data-tr="Hakkımda">About</a>
+          <a href="#experience" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Experience" data-tr="Deneyim">Experience</a>
+          <a href="#portfolio" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
+          <a href="#interests" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Interests" data-tr="İlgi Alanları">Interests</a>
+          <button id="lang-toggle" class="text-xs font-medium px-3 py-1.5 rounded-full border border-slate-200 text-slate-600 hover:bg-slate-50 transition-colors cursor-pointer">TR</button>
         </div>
 
-        <div class="row">
-          <div class="col-lg-4">
-            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="">
+        <!-- Mobile menu button -->
+        <div class="flex items-center gap-3 md:hidden">
+          <button id="lang-toggle-mobile" class="text-xs font-medium px-3 py-1.5 rounded-full border border-slate-200 text-slate-600 hover:bg-slate-50 transition-colors cursor-pointer">TR</button>
+          <button id="mobile-menu-btn" class="p-2 rounded-lg hover:bg-slate-100 transition-colors" aria-label="Menu">
+            <svg class="w-5 h-5 text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile nav -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-slate-100">
+        <div class="flex flex-col gap-1 pt-3">
+          <a href="#about" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="About" data-tr="Hakkımda">About</a>
+          <a href="#experience" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Experience" data-tr="Deneyim">Experience</a>
+          <a href="#portfolio" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
+          <a href="#interests" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Interests" data-tr="İlgi Alanları">Interests</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-16">
+
+    <!-- Hero Section -->
+    <section class="py-20 sm:py-28">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+          <div class="shrink-0">
+            <img src="assets/img/my-profile-img.jpg" alt="Suat Ozkaya" class="w-36 h-36 sm:w-44 sm:h-44 rounded-full object-cover ring-4 ring-slate-100 shadow-lg">
           </div>
-          <div class="col-lg-8 content">
-            <h3>Mobile Developer<br>Project Manager Professional</h3>
-            <p class="fst-italic py-3">
-              Flutter Engineer with a strong background in developing innovative mobile applications. Experienced in migrating and optimizing mobile apps for enhanced performance. Possess theoretical and practical expertise in the automotive industry, with hands-on involvement in project management. Adept at collaborating with multinational teams and thriving in diverse, dynamic environments.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>suat.ozkaya@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>YouTube:</strong> <span><a href="https://www.youtube.com/@kodplanet" target="_blank">@kodplanet</a></span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>GitHub:</strong> <span><a href="https://github.com/ozkayas" target="_blank">@ozkayas</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>LeetCode:</strong> <span><a href="https://leetcode.com/suatozkaya" target="_blank">@suatozkaya</a></span></li>
-                </ul>
-              </div>
+          <div class="text-center md:text-left">
+            <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">Suat Ozkaya</h1>
+            <p class="mt-2 text-lg text-accent font-semibold" data-en="Senior Mobile Engineer & Product Builder" data-tr="Kıdemli Mobil Mühendisi & Ürün Geliştirici">Senior Mobile Engineer & Product Builder</p>
+            <p class="mt-4 text-slate-600 max-w-xl leading-relaxed text-sm sm:text-base" data-en="Senior Mobile Engineer with 5+ years of Flutter and native mobile experience, leveraging 13 years of industrial engineering excellence (PMP®). Specialized in clean architecture, mission-critical systems (Turkish Airlines, Bosopt), and AI-driven software development (&quot;Engineering with AI, not vibe coding&quot;). Dedicated Japanese learner (JLPT N4 candidate) with a published AI study app (KensAI) live on App Store and Google Play." data-tr="5+ yıl canlı ortam Flutter ve native mobil deneyimine sahip, 13 yıllık endüstriyel mühendislik temeliyle (PMP®) çalışan Kıdemli Mobil Mühendisi. Temiz mimari, kritik operasyonel sistemler (THY, Bosopt) ve yapay zeka destekli yazılım mühendisliği (&quot;Engineering with AI, not vibe coding&quot;) konularında uzman. Mağazalarda canlıda KensAI uygulaması bulunan ve JLPT N4 sınavına hazırlanan Japonca öğrencisi.">Senior Mobile Engineer with 5+ years of Flutter and native mobile experience, leveraging 13 years of industrial engineering excellence (PMP®). Specialized in clean architecture, mission-critical systems (Turkish Airlines, Bosopt), and AI-driven software development ("Engineering with AI, not vibe coding"). Dedicated Japanese learner (JLPT N4 candidate) with a published AI study app (KensAI) live on App Store and Google Play.</p>
+            <div class="flex items-center justify-center md:justify-start gap-4 mt-6">
+              <a href="https://github.com/ozkayas" target="_blank" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors" aria-label="GitHub">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/sozkaya/" target="_blank" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors" aria-label="LinkedIn">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/@kodplanet" target="_blank" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors" aria-label="YouTube">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <a href="mailto:suatozkaya@gmail.com" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors" aria-label="Email">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              </a>
+              <a href="Suat_Ozkaya_CV.pdf" target="_blank" class="ml-2 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-blue-700 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <span data-en="Resume" data-tr="CV">Resume</span>
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background d-none">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row skills-content skills-animation">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>JavaScript</span> <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-          </div>
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill"><span>PHP</span> <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>WordPress/CMS</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Photoshop</span> <i class="val">55%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-          </div>
-
+    <!-- About / Skills Section -->
+    <section id="about" class="py-16 bg-slate-50/50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-8" data-en="Technical Skills & Expertise" data-tr="Teknik Yetenekler & Uzmanlıklar">Technical Skills & Expertise</h2>
+        <div class="flex flex-wrap gap-2">
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-blue-50 text-blue-700 border border-blue-200/60">Flutter</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-blue-50 text-blue-700 border border-blue-200/60">Dart</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-blue-50 text-blue-700 border border-blue-200/60">Swift (iOS)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-blue-50 text-blue-700 border border-blue-200/60">Kotlin (Android)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">Clean Architecture</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">BLoC / Cubit</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">Platform Channels</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">BLE Beacons & GPS</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-violet-50 text-violet-700 border border-violet-200/60">Gemini Developer API</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-violet-50 text-violet-700 border border-violet-200/60">AI Coding Agents (Antigravity/Claude)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-purple-50 text-purple-700 border border-purple-200/60">AWS Serverless (Lambda, DynamoDB)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-orange-50 text-orange-700 border border-orange-200/60">Firebase (Crashlytics, Perf, Auth)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-orange-50 text-orange-700 border border-orange-200/60">Sentry</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">Storybook</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-green-50 text-green-700 border border-green-200/60">Git & CI/CD</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-amber-50 text-amber-800 border border-amber-200/60 font-semibold">PMP® Certified</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">English (Fluent)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-rose-50 text-rose-700 border border-rose-200/60 font-semibold">Japanese (JLPT N4 Candidate)</span>
+          <span class="skill-badge px-3 py-1.5 text-sm font-medium rounded-full bg-slate-100 text-slate-700 border border-slate-200/60">French (Professional)</span>
         </div>
-
       </div>
+    </section>
 
-    </section><!-- /Skills Section -->
+    <!-- Experience Section -->
+    <section id="experience" class="py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-10" data-en="Work Experience" data-tr="İş Deneyimi">Work Experience</h2>
 
-    <!-- Resume/Experience Section -->
-    <section id="experience" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Experience</h2>
-        <p>Professional journey in Mobile Development and Project Management</p>
-      </div>
+        <div class="space-y-12">
 
-      <div class="container">
-        <div class="row">
-          <!-- Professional Experience -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Professional Developer Experience</h3>
-            
-            <!-- Turkish Airlines -->
-            <div class="resume-item">
-              <h4>Flutter Developer</h4>
-              <h5>Turkish Airlines - 2023 - Present</h5>
-              <ul>
-                <li><strong>CrewApp Project:</strong> Developed an application for flight crew and pilots, incorporating offline support. Utilized RealmDB, Bloc, Firebase to ensure reliable performance even without internet connectivity.</li>
-                <li><strong>TechAssist Project:</strong> Successfully migrated an operational app from Native (iOS & Android) to Flutter, resulting in a seamless 24/7 usage by the technical staff.</li>
-                <li><strong>Design System Implementation:</strong> Implemented Storybook and theming directly from Figma design assets, ensuring consistent UI/UX across the application.</li>
-              </ul>
+          <!-- Bosopt -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4 mb-4">
+              <span class="shrink-0 text-sm text-slate-400 sm:w-36 sm:text-right tabular-nums" data-en="Feb 2026 - Present" data-tr="Şub 2026 - Devam">Feb 2026 - Present</span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900" data-en="Senior Fullstack Mobile Engineer (Contract)" data-tr="Kıdemli Fullstack Mobil Mühendisi (Kontratlı)">Senior Fullstack Mobile Engineer (Contract)</h3>
+                <p class="text-accent font-medium text-sm">Bosopt Inc, USA</p>
+              </div>
             </div>
-
-            <!-- Evreka -->
-            <div class="resume-item">
-              <h4>Flutter Developer</h4>
-              <h5>2021 - 2023</h5>
-              <p><em>Evreka</em></p>
-              <ul>
-                <li><strong>Evreka 360 Mobile:</strong> Developed key modules including Asset Management, Fleet Tracking, and Operations Management</li>
-                <li><strong>Design System:</strong> Created Evreka Design System with custom Flutter widgets and storybook implementation</li>
-                <li><strong>Migration Lead:</strong> Led null safety migration for multiple codebases</li>
-                <li>Tech stack: Jira, Figma, Postman, Storybook, Github, Slack, Sentry, Google Maps</li>
-              </ul>
-            </div>
-
-            <!-- Freelance -->
-            <div class="resume-item">
-              <h4>Flutter Developer</h4>
-              <h5>2020 - 2021</h5>
-              <p><em>Freelance</em></p>
-              <ul>
-                <li><strong>Routing Manager:</strong> Lead Developer for Flutter Web project with AWS Cognito, OpenStreetMap</li>
-                <li><strong>DoaGreen:</strong> IoT project for smart bio air-purifiers monitoring</li>
-                <li><strong>PayProUz:</strong> Online payment and money transfer service</li>
-                <li>Tech stack: Map integration, Rest API, FCM, AWS Amplify, Firebase Remote Config, Sentry</li>
+            <div class="sm:ml-40">
+              <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">Driver Execution Mobile App:</strong> <span data-en="Built high-performance driver app with turn-by-turn routing, digital proof of delivery (ePOD), and robust offline caching for uninterrupted service in low-connectivity zones." data-tr="Düşük bağlantılı alanlarda kesintisiz hizmet için akıllı navigasyon, dijital teslimat kanıtı (ePOD) ve güçlü offline önbellekleme özelliklerine sahip yüksek performanslı sürücü uygulaması geliştirdim.">Built high-performance driver app with turn-by-turn routing, digital proof of delivery (ePOD), and robust offline caching for uninterrupted service in low-connectivity zones.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">Operations Control Dashboard:</strong> <span data-en="Architected real-time fleet visibility dashboard on Flutter Web with live Google Maps API tracking, dispatching algorithms, and dynamic analytics." data-tr="Canlı Google Maps API takibi, dağıtım algoritmaları ve dinamik analitikler içeren filo kontrol panelini Flutter Web üzerinde tasarladım.">Architected real-time fleet visibility dashboard on Flutter Web with live Google Maps API tracking, dispatching algorithms, and dynamic analytics.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">AWS Serverless Backend:</strong> <span data-en="Deployed scalable cloud infrastructure using AWS Lambda, DynamoDB, and Cognito to handle rapid multi-tenant expansion." data-tr="Hızlı büyümeyi destekleyen AWS Lambda, DynamoDB ve Cognito tabanlı ölçeklenebilir sunucusuz bulut altyapısı kurdum.">Deployed scalable cloud infrastructure using AWS Lambda, DynamoDB, and Cognito to handle rapid multi-tenant expansion.</span></span>
+                </li>
               </ul>
             </div>
           </div>
 
-          <!-- Manufacturing Experience -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Manufacturing Experience</h3>
-            
-            <!-- Climart -->
-            <div class="resume-item">
-              <h4>Plant Manager</h4>
-              <h5>Climart - 2019 - 2021</h5>
-              <p>Re-organized the company and updated product range for electrical vehicles</p>
+          <!-- Turkish Airlines -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4 mb-4">
+              <span class="shrink-0 text-sm text-slate-400 sm:w-36 sm:text-right tabular-nums" data-en="Jun 2023 - Jan 2026" data-tr="Haz 2023 - Oca 2026">Jun 2023 - Jan 2026</span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900" data-en="Flutter Mobile Developer / Lead Migration Engineer" data-tr="Flutter Mobil Geliştirici / Kıdemli Geçiş Mühendisi">Flutter Mobile Developer / Lead Migration Engineer</h3>
+                <p class="text-accent font-medium text-sm">Turkish Airlines</p>
+              </div>
             </div>
-
-            <!-- Orhan Holding -->
-            <div class="resume-item">
-              <h4>Production Manager</h4>
-              <h5>Orhan Holding - 2018 - 2019</h5>
-              <p>Head of Manufacturing and coordinator of Lean Manufacturing Activities</p>
-            </div>
-
-            <!-- Renault-Nissan -->
-            <div class="resume-item">
-              <h4>Project Manager</h4>
-              <h5>Renault-Nissan Alliance - 2008 - 2018</h5>
-              <ul>
-                <li>Managed Lean Manufacturing Workshop Project (Budget: 370k€)</li>
-                <li>Led Final Assembly Factory Project (Budget: 1300k€)</li>
-                <li>Worked on Renault Fluence Vehicle Project with international team</li>
-                <li>Implemented JIT battery production process for electric vehicles</li>
-                <li>Installed chassis part production lines for Clio-3 Project</li>
+            <div class="sm:ml-40">
+              <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">Check-In App (Beacon Migration):</strong> <span data-en="Maintained legacy native apps and spearheaded full migration to Flutter with an offline-first architecture for 35,000+ crew members using Bluetooth BLE Beacons & GPS, reducing manual check-in errors by 10% and decreasing check-in time to seconds." data-tr="Mevcut native uygulamaların bakımını sürdürürken, Bluetooth BLE Beacon ve GPS kullanarak 35.000+ uçuş personeli için uygulamayı offline-first mimariyle sıfırdan Flutter'a taşıdım; manuel hataları %10 azalttım.">Maintained legacy native apps and spearheaded full migration to Flutter with an offline-first architecture for 35,000+ crew members using Bluetooth BLE Beacons & GPS, reducing manual check-in errors by 10% and decreasing check-in time to seconds.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">Maintenance App (Native Maintenance & Full Rewrite):</strong> <span data-en="Directly owned native Swift & Kotlin app maintenance for 3 months, then authored ~95% of the codebase from scratch in Flutter over 3 months by reading native code, unifying two platforms into a single repository for 7,500+ technical staff." data-tr="3 ay boyunca native iOS (Swift) ve Android (Kotlin) uygulamalarının bakımını bizzat üstlendim; ardından native kodu okuyup 3 ayda %95 oranında tek başıma sıfırdan Flutter'a taşıyarak 7.500+ teknik personel için tek repoya indirdim.">Directly owned native Swift & Kotlin app maintenance for 3 months, then authored ~95% of the codebase from scratch in Flutter over 3 months by reading native code, unifying two platforms into a single repository for 7,500+ technical staff.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">E-Logbook App:</strong> <span data-en="Converted manual paper-based pilot logbooks into a digital offline-first mobile app for 8,000+ pilots, achieving substantial operational time savings." data-tr="8.000+ pilot için kağıt tabanlı log defterlerini offline-first mobil uygulamaya dönüştürerek operasyonel süreçleri dijitalleştirdim.">Converted manual paper-based pilot logbooks into a digital offline-first mobile app for 8,000+ pilots, achieving substantial operational time savings.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">Architecture & Design System:</strong> <span data-en="Enforced Clean Architecture, reduced crash rates by 30% via Sentry & Firebase Crashlytics, and managed the corporate design system via custom Flutter widgets & Storybook." data-tr="Clean Architecture uygulayarak Sentry ve Firebase Crashlytics ile çökme oranlarını %30 düşürdüm; Storybook ve özel widget'lar ile kurumsal tasarım sistemini kurdum.">Enforced Clean Architecture, reduced crash rates by 30% via Sentry & Firebase Crashlytics, and managed the corporate design system via custom Flutter widgets & Storybook.</span></span>
+                </li>
               </ul>
+            </div>
+          </div>
+
+          <!-- Evreka -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4 mb-4">
+              <span class="shrink-0 text-sm text-slate-400 sm:w-36 sm:text-right tabular-nums" data-en="Oct 2021 - May 2023" data-tr="Eki 2021 - May 2023">Oct 2021 - May 2023</span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900" data-en="Flutter Mobile Developer" data-tr="Flutter Mobil Geliştirici">Flutter Mobile Developer</h3>
+                <p class="text-accent font-medium text-sm">Evreka - Remote</p>
+              </div>
+            </div>
+            <div class="sm:ml-40">
+              <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">Evreka 360 & FieldWork:</strong> <span data-en="Developed core IoT fleet tracking modules used by global clients, boosting user retention by 20% in PoC phases." data-tr="Uluslararası müşteriler tarafından kullanılan IoT filo takip modüllerini geliştirdim, PoC aşamalarında kullanıcı tutma oranını %20 artırdım.">Developed core IoT fleet tracking modules used by global clients, boosting user retention by 20% in PoC phases.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span data-en="Built reusable UI component library via Storybook; authored automated widget and integration tests ensuring reliable releases." data-tr="Storybook ile ekip çapında yeniden kullanılabilir UI kütüphanesi kurdum; güvenilir sürümler için otomatik testler yazdım.">Built reusable UI component library via Storybook; authored automated widget and integration tests ensuring reliable releases.</span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span data-en="Monitored app health, memory management, and network telemetry using Sentry and Firebase." data-tr="Sentry ve Firebase araçlarıyla uygulama sağlığını, bellek kullanımını ve ağ telemetrisini optimize ettim.">Monitored app health, memory management, and network telemetry using Sentry and Firebase.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Freelance -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4 mb-4">
+              <span class="shrink-0 text-sm text-slate-400 sm:w-36 sm:text-right tabular-nums" data-en="Prior to 2021" data-tr="2021 Öncesi">Prior to 2021</span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900" data-en="Flutter Mobile & React Web Developer" data-tr="Flutter Mobil & React Web Geliştirici">Flutter Mobile & React Web Developer</h3>
+                <p class="text-accent font-medium text-sm">Freelance - Remote</p>
+              </div>
+            </div>
+            <div class="sm:ml-40">
+              <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">DoaGreen:</strong> <span data-en="Engineered IoT smart bio air-purifier mobile application for real-time monitoring and scheduling." data-tr="Akıllı biyolojik hava temizleyicilerin gerçek zamanlı izlenmesi ve yönetimi için IoT mobil uygulamasını geliştirdim.">Engineered IoT smart bio air-purifier mobile application for real-time monitoring and scheduling.</span></span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent"></span>
+                  <span><strong class="text-slate-700">PayProUz:</strong> <span data-en="Lead mobile developer for financial platform facilitating digital money transfers and multi-service bill payments." data-tr="Online para transferi ve fatura ödeme süreçlerini kolaylaştıran finansal platform için lider mobil geliştirici.">Lead mobile developer for financial platform facilitating digital money transfers and multi-service bill payments.</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Manufacturing & Engineering -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-4 mb-4">
+              <span class="shrink-0 text-sm text-slate-400 sm:w-36 sm:text-right tabular-nums">2008 - 2021</span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900" data-en="Project Manager / Industrial Engineer" data-tr="Proje Yöneticisi / Endüstri Mühendisi">Project Manager / Industrial Engineer</h3>
+                <p class="text-accent font-medium text-sm">Renault-Nissan, Orhan Holding, Climart</p>
+              </div>
+            </div>
+            <div class="sm:ml-40">
+              <p class="text-sm text-slate-600 leading-relaxed" data-en="Managed international automotive programs, driving production optimization, disciplined engineering execution, and cross-functional team leadership. 13+ years of engineering rigor applied directly to modern software architecture." data-tr="Uluslararası otomotiv projelerini yönettim, üretim süreçlerini optimize ettim ve çapraz fonksiyonlu takımlara liderlik ettim. 13+ yıllık mühendislik disiplinini doğrudan modern yazılım mimarisine uyguluyorum.">Managed international automotive programs, driving production optimization, disciplined engineering execution, and cross-functional team leadership. 13+ years of engineering rigor applied directly to modern software architecture.</p>
             </div>
           </div>
 
@@ -261,146 +275,141 @@
     </section>
 
     <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section light-background">
-      <style>
-        .portfolio-content img {
-          width: 100%;
-          height: 200px;
-          object-fit: contain;
-          background-color: #f8f9fa;
-          padding: 1rem;
-          border: 1px solid #dee2e6;
-          border-radius: 8px;
-        }
+    <section id="portfolio" class="py-16 bg-slate-50/50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-2" data-en="Featured Projects & Live Apps" data-tr="Öne Çıkan Projeler & Canlı Uygulamalar">Featured Projects & Live Apps</h2>
+        <p class="text-slate-500 mb-10" data-en="Production mobile apps and engineering projects I've built and shipped" data-tr="Geliştirip canlıya aldığım mobil uygulamalar ve mühendislik projeleri">Production mobile apps and engineering projects I've built and shipped</p>
 
-        .portfolio-content {
-          background-color: white;
-          border-radius: 12px;
-          box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
-          overflow: hidden;
-        }
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
-        .portfolio-info {
-          padding: 1rem;
-          border-top: 1px solid #dee2e6;
-        }
-      </style>
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p>Some projects and applications I've developed</p>
-      </div>
-
-      <div class="container">
-        <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
-          <!-- Evreka 360 -->
-          <div class="col-lg-4 col-md-6 portfolio-item">
-            <div class="portfolio-content h-100">
-              <img src="assets/img/portfolio/evreka360.png" class="img-fluid" alt="Evreka 360">
-              <div class="portfolio-info">
-                <h4>Evreka 360</h4>
-                <p>Waste Management platform</p>
-                <div class="portfolio-links">
-                  <a href="https://evreka.co" target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+          <!-- KensAI (Featured #1) -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 group">
+            <div class="bg-white rounded-xl border border-blue-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow relative">
+              <div class="absolute top-3 right-3 bg-accent text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wide">Live App</div>
+              <div class="p-4 bg-slate-50/50 flex items-center justify-center">
+                <img src="assets/img/portfolio/kensai.png" alt="KensAI" class="w-full h-40 object-contain rounded-lg">
+              </div>
+              <div class="p-4 border-t border-slate-100">
+                <h3 class="font-semibold text-slate-900">KensAI</h3>
+                <p class="text-sm text-slate-500 mt-1" data-en="AI-assisted JLPT Japanese exam preparation app with spaced repetition & smart quizzes" data-tr="Aralıklı tekrar ve yapay zeka destekli JLPT Japonca sınav hazırlık uygulaması">AI-assisted JLPT Japanese exam preparation app with spaced repetition & smart quizzes</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 font-medium">Flutter</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">AI Tutor</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">JLPT N5-N1</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Firebase</span>
                 </div>
-                <div class="portfolio-tags">
-                  <span class="badge bg-light text-dark">Waste Management</span>
-                  <span class="badge bg-light text-dark">Storybook</span>
-                  <span class="badge bg-light text-dark">List&Map View</span>
+                <div class="flex items-center gap-3 mt-4">
+                  <a href="https://play.google.com/store/apps/details?id=dev.suat.jlptbites" target="_blank" class="inline-flex items-center gap-1 text-sm font-medium text-accent hover:text-blue-700 transition-colors">
+                    <span>Google Play</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </a>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- PayProUz -->
-          <div class="col-lg-4 col-md-6 portfolio-item">
-            <div class="portfolio-content h-100">
-              <img src="assets/img/portfolio/payprouz.png" class="img-fluid" alt="PayProUz">
-              <div class="portfolio-info">
-                <h4>PayProUz</h4>
-                <p>Professional payment solution for iOS and Android</p>
-                <div class="portfolio-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.payPRO.paypro_mobile" target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+          <!-- Evreka 360 -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 group">
+            <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+              <div class="p-4 bg-slate-50/50">
+                <img src="assets/img/portfolio/evreka360.png" alt="Evreka 360" class="w-full h-40 object-contain">
+              </div>
+              <div class="p-4 border-t border-slate-100">
+                <h3 class="font-semibold text-slate-900">Evreka 360</h3>
+                <p class="text-sm text-slate-500 mt-1" data-en="Enterprise waste management & IoT fleet tracking platform" data-tr="Kurumsal atık yönetimi ve IoT filo takip platformu">Enterprise waste management & IoT fleet tracking platform</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Flutter</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">IoT Fleet</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Storybook</span>
                 </div>
-                <div class="portfolio-tags">
-                  <span class="badge bg-light text-dark">Payment</span>
-                  <span class="badge bg-light text-dark">Professional</span>
-                  <span class="badge bg-light text-dark">iOS</span>
-                  <span class="badge bg-light text-dark">Android</span>
-                </div>
+                <a href="https://evreka.co" target="_blank" class="inline-flex items-center gap-1 text-sm text-accent hover:text-blue-700 mt-4 transition-colors">
+                  <span data-en="Visit" data-tr="Ziyaret Et">Visit</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
               </div>
             </div>
           </div>
 
           <!-- Flutter Widget Storybook -->
-          <div class="col-lg-4 col-md-6 portfolio-item">
-            <div class="portfolio-content h-100">
-              <img src="assets/img/portfolio/storybook.png" class="img-fluid" alt="Flutter Widget Storybook">
-              <div class="portfolio-info">
-                <h4>Flutter Widget Storybook</h4>
-                <p>UI component library with Figma integration</p>
-                <div class="portfolio-links">
-                  <a href="https://mobile-components.evreka.co" target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 group">
+            <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+              <div class="p-4 bg-slate-50/50">
+                <img src="assets/img/portfolio/storybook.png" alt="Flutter Widget Storybook" class="w-full h-40 object-contain">
+              </div>
+              <div class="p-4 border-t border-slate-100">
+                <h3 class="font-semibold text-slate-900">Flutter Widget Storybook</h3>
+                <p class="text-sm text-slate-500 mt-1" data-en="Corporate UI component library with Figma design system integration" data-tr="Figma tasarım sistemi entegrasyonlu kurumsal UI bileşen kütüphanesi">Corporate UI component library with Figma design system integration</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Storybook</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Design System</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">UI/UX</span>
                 </div>
-                <div class="portfolio-tags">
-                  <span class="badge bg-light text-dark">Storybook</span>
-                  <span class="badge bg-light text-dark">UI/UX</span>
-                  <span class="badge bg-light text-dark">Figma</span>
-                </div>
+                <a href="https://mobile-components.evreka.co" target="_blank" class="inline-flex items-center gap-1 text-sm text-accent hover:text-blue-700 mt-4 transition-colors">
+                  <span data-en="Visit" data-tr="Ziyaret Et">Visit</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
               </div>
             </div>
           </div>
 
           <!-- Routing Manager -->
-          <div class="col-lg-4 col-md-6 portfolio-item">
-            <div class="portfolio-content h-100">
-              <img src="assets/img/portfolio/routing.jpeg" class="img-fluid" alt="Routing Manager">
-              <div class="portfolio-info">
-                <h4>Routing Manager</h4>
-                <p>Responsive web application for route management</p>
-                <div class="portfolio-tags">
-                  <span class="badge bg-light text-dark">Map</span>
-                  <span class="badge bg-light text-dark">Routing</span>
-                  <span class="badge bg-light text-dark">FlutterWeb</span>
-                  <span class="badge bg-light text-dark">DataTable</span>
-                  <span class="badge bg-light text-dark">Responsive</span>
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 group">
+            <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+              <div class="p-4 bg-slate-50/50">
+                <img src="assets/img/portfolio/routing.jpeg" alt="Routing Manager" class="w-full h-40 object-contain">
+              </div>
+              <div class="p-4 border-t border-slate-100">
+                <h3 class="font-semibold text-slate-900">Routing Manager</h3>
+                <p class="text-sm text-slate-500 mt-1" data-en="Responsive web application for live fleet routing and last-mile management" data-tr="Filo rotalama ve son kilometre yönetimi için responsive web uygulaması">Responsive web application for live fleet routing and last-mile management</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Google Maps</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Flutter Web</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Analytics</span>
                 </div>
               </div>
             </div>
           </div>
 
           <!-- DOA Green -->
-          <div class="col-lg-4 col-md-6 portfolio-item">
-            <div class="portfolio-content h-100">
-              <img src="assets/img/portfolio/doagreen.png" class="img-fluid" alt="DOA Green">
-              <div class="portfolio-info">
-                <h4>DOA Green</h4>
-                <p>IoT startup project for smart solutions</p>
-                <div class="portfolio-links">
-                  <a href="https://doagreen.com" target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 group">
+            <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+              <div class="p-4 bg-slate-50/50">
+                <img src="assets/img/portfolio/doagreen.png" alt="DOA Green" class="w-full h-40 object-contain">
+              </div>
+              <div class="p-4 border-t border-slate-100">
+                <h3 class="font-semibold text-slate-900">DOA Green</h3>
+                <p class="text-sm text-slate-500 mt-1" data-en="IoT smart device management for bio air-purifiers with scheduling" data-tr="Biyolojik hava temizleyiciler için IoT akıllı cihaz yönetimi ve zamanlama">IoT smart device management for bio air-purifiers with scheduling</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">IoT</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Flutter</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Hardware Sync</span>
                 </div>
-                <div class="portfolio-tags">
-                  <span class="badge bg-light text-dark">IoT</span>
-                  <span class="badge bg-light text-dark">StartUp</span>
-                </div>
+                <a href="https://doagreen.com" target="_blank" class="inline-flex items-center gap-1 text-sm text-accent hover:text-blue-700 mt-4 transition-colors">
+                  <span data-en="Visit" data-tr="Ziyaret Et">Visit</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
               </div>
             </div>
           </div>
 
-          <!-- Wordle Clone TR -->
-          <div class="col-lg-4 col-md-6 portfolio-item">
-            <div class="portfolio-content h-100">
-              <img src="assets/img/portfolio/kelimece.png" class="img-fluid" alt="kelimece">
-              <div class="portfolio-info">
-                <h4>Kelimece</h4>
-                <p>Turkish version of the popular word game : Wordle</p>
-                <div class="portfolio-links">
-                  <a href="https://play.google.com/store/apps/details?id=dev.suat.kelimece" target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+          <!-- Kelimece -->
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 group">
+            <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+              <div class="p-4 bg-slate-50/50">
+                <img src="assets/img/portfolio/kelimece.png" alt="Kelimece" class="w-full h-40 object-contain">
+              </div>
+              <div class="p-4 border-t border-slate-100">
+                <h3 class="font-semibold text-slate-900">Kelimece</h3>
+                <p class="text-sm text-slate-500 mt-1" data-en="Turkish version of the popular word puzzle game: Wordle" data-tr="Popüler kelime oyunu Wordle'ın Türkçe mobil versiyonu">Turkish version of the popular word puzzle game: Wordle</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Flutter</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">BLoC</span>
+                  <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Game Logic</span>
                 </div>
-                <div class="portfolio-tags">
-                  <span class="badge bg-light text-dark">FlutterWeb</span>
-                  <span class="badge bg-light text-dark">Bloc</span>
-                </div>
+                <a href="https://play.google.com/store/apps/details?id=dev.suat.kelimece" target="_blank" class="inline-flex items-center gap-1 text-sm text-accent hover:text-blue-700 mt-4 transition-colors">
+                  <span data-en="Google Play" data-tr="Google Play">Google Play</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
               </div>
             </div>
           </div>
@@ -410,81 +419,52 @@
     </section>
 
     <!-- Interests Section -->
-    <section id="interests" class="interests section">
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Interests</h2>
-        <p>Beyond coding, here are some things that I'm passionate about</p>
-      </div>
+    <section id="interests" class="py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-2" data-en="Interests & Passions" data-tr="İlgi Alanları">Interests & Passions</h2>
+        <p class="text-slate-500 mb-10" data-en="Beyond engineering, here are some areas I'm deeply passionate about" data-tr="Mühendisliğin ötesinde, tutku duyduğum bazı alanlar">Beyond engineering, here are some areas I'm deeply passionate about</p>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
-          <div class="col-lg-4 col-md-6">
-            <div class="interests-item">
-              <i class="bi bi-book"></i>
-              <h3>Reading</h3>
-              <p>Passionate about reading technical books and science fiction novels</p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="p-6 rounded-xl border border-slate-200/80 bg-white text-center shadow-sm">
+              <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+              <h3 class="font-semibold text-slate-900" data-en="Technical Reading & Sci-Fi" data-tr="Teknik Okuma & Bilim Kurgu">Technical Reading & Sci-Fi</h3>
+              <p class="text-sm text-slate-500 mt-2" data-en="Passionate about systems architecture books, Japanese literature, and science fiction" data-tr="Yazılım mimarisi kitapları, Japon edebiyatı ve bilim kurgu okumaya tutkulu">Passionate about systems architecture books, Japanese literature, and science fiction</p>
             </div>
           </div>
-
-          <div class="col-lg-4 col-md-6">
-            <div class="interests-item">
-              <i class="bi bi-camera"></i>
-              <h3>Photography</h3>
-              <p>Amateur photographer with interest in landscape and street photography</p>
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="p-6 rounded-xl border border-slate-200/80 bg-white text-center shadow-sm">
+              <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z"/></svg>
+              <h3 class="font-semibold text-slate-900" data-en="Photography" data-tr="Fotoğraf">Photography</h3>
+              <p class="text-sm text-slate-500 mt-2" data-en="Street and travel photography capturing cityscapes and cultural moments" data-tr="Şehir manzaralarını ve kültürel anları yakalayan sokak ve seyahat fotoğrafçılığı">Street and travel photography capturing cityscapes and cultural moments</p>
             </div>
           </div>
-
-          <div class="col-lg-4 col-md-6">
-            <div class="interests-item">
-              <i class="bi bi-music-note-beamed"></i>
-              <h3>Music</h3>
-              <p>Enjoy playing guitar and attending live concerts</p>
+          <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
+            <div class="p-6 rounded-xl border border-slate-200/80 bg-white text-center shadow-sm">
+              <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 9l10.5-3m0 6.553v3.75a2.25 2.25 0 01-1.632 2.163l-1.32.377a1.803 1.803 0 11-.99-3.467l2.31-.66a2.25 2.25 0 001.632-2.163zm0 0V2.25L9 5.25v10.303m0 0v3.75a2.25 2.25 0 01-1.632 2.163l-1.32.377a1.803 1.803 0 01-.99-3.467l2.31-.66A2.25 2.25 0 009 15.553z"/></svg>
+              <h3 class="font-semibold text-slate-900" data-en="Music & Coding Content" data-tr="Müzik & Kod İçerikleri">Music & Kod İçerikleri</h3>
+              <p class="text-sm text-slate-500 mt-2" data-en="Playing guitar and producing developer tutorials on YouTube (@kodplanet, 11k+ subs)" data-tr="Gitar çalmak ve YouTube'da (@kodplanet, 11k+ abone) yazılım eğitim içerikleri üretmek">Playing guitar and producing developer tutorials on YouTube (@kodplanet, 11k+ subs)</p>
             </div>
           </div>
-
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Suat Ozkaya</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-200/60">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <p class="text-sm text-slate-400">&copy; 2026 Suat Ozkaya &bull; Built with passion & precision</p>
     </div>
-
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- Scroll to top -->
+  <button id="scroll-top" class="fixed bottom-6 right-6 z-50 w-10 h-10 rounded-full bg-accent text-white shadow-lg opacity-0 invisible transition-all duration-300 hover:bg-blue-600 cursor-pointer flex items-center justify-center" aria-label="Scroll to top">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+  </button>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
+  <!-- Main JS -->
   <script src="assets/js/main.js"></script>
 
 </body>
