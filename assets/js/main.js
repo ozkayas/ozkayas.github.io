@@ -105,4 +105,24 @@
   if (currentLang !== "en") {
     applyLang(currentLang);
   }
+  // Theme toggle (light/dark). Initial class is set by the inline script in <head>.
+  const root = document.documentElement;
+  const media = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function savedTheme() {
+    try { return localStorage.getItem("theme"); } catch (e) { return null; }
+  }
+
+  document.querySelectorAll(".theme-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const dark = !root.classList.contains("dark");
+      root.classList.toggle("dark", dark);
+      try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
+    });
+  });
+
+  // Follow OS changes until the visitor picks a theme explicitly
+  media.addEventListener("change", (e) => {
+    if (!savedTheme()) root.classList.toggle("dark", e.matches);
+  });
 })();
