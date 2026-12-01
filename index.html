@@ -61,8 +61,8 @@
         <div class="hidden md:flex items-center gap-8">
           <a href="#about" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="About" data-tr="Hakkımda">About</a>
           <a href="#experience" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Experience" data-tr="Deneyim">Experience</a>
-          <a href="#portfolio" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
           <a href="#open-source" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Open Source" data-tr="Açık Kaynak">Open Source</a>
+          <a href="#portfolio" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
           <a href="#interests" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Interests" data-tr="İlgi Alanları">Interests</a>
           <button class="theme-toggle p-1.5 rounded-full border border-slate-200 text-slate-600 hover:bg-slate-50 transition-colors cursor-pointer" aria-label="Toggle dark mode" title="Toggle dark mode">
             <svg class="icon-moon w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/></svg>
@@ -91,8 +91,8 @@
         <div class="flex flex-col gap-1 pt-3">
           <a href="#about" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="About" data-tr="Hakkımda">About</a>
           <a href="#experience" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Experience" data-tr="Deneyim">Experience</a>
-          <a href="#portfolio" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
           <a href="#open-source" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Open Source" data-tr="Açık Kaynak">Open Source</a>
+          <a href="#portfolio" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
           <a href="#interests" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Interests" data-tr="İlgi Alanları">Interests</a>
         </div>
       </div>
@@ -299,8 +299,83 @@
       </div>
     </section>
 
+    <!-- Open Source / Agent Skills Section -->
+    <section id="open-source" class="py-16 bg-slate-50/50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-2" data-en="Open Source Agent Skills" data-tr="Açık Kaynak Agent Skill'leri">Open Source Agent Skills</h2>
+        <p class="text-slate-500 mb-10" data-en="Skills I've published for Claude Code, Codex and other AI coding agents" data-tr="Claude Code, Codex ve diğer yapay zeka kodlama ajanları için yayınladığım skill'ler">Skills I've published for Claude Code, Codex and other AI coding agents</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <a href="https://github.com/ozkayas/agentic-repo-lint" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
+            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                <h3 class="font-semibold text-slate-900 font-mono text-sm">agentic-repo-lint</h3>
+              </div>
+              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Cleanup audit for repos that Claude Code, Codex and Antigravity work in: finds unused skills, duplicate MCP servers, contradicting instructions and stale paths. Reports only, touches nothing." data-tr="Claude Code, Codex ve Antigravity&#x27;nin çalıştığı repolar için temizlik denetimi: kullanılmayan skill&#x27;leri, mükerrer MCP sunucularını, çelişen talimatları ve eskimiş yolları bulur. Sadece raporlar, hiçbir şeye dokunmaz.">Cleanup audit for repos that Claude Code, Codex and Antigravity work in: finds unused skills, duplicate MCP servers, contradicting instructions and stale paths. Reports only, touches nothing.</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Claude Code</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Codex</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">MCP</span>
+              </div>
+              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
+                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+          </a>
+          <a href="https://github.com/ozkayas/mac-cleanup" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
+            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                <h3 class="font-semibold text-slate-900 font-mono text-sm">mac-cleanup</h3>
+              </div>
+              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Scans your Mac with Mole, opens a local report where you tick what to remove, and cleans only that. The agent never deletes anything on its own judgment." data-tr="Mac&#x27;inizi Mole ile tarar, neyin silineceğini işaretlediğiniz yerel bir rapor açar ve sadece onu temizler. Ajan kendi kararıyla hiçbir şey silmez.">Scans your Mac with Mole, opens a local report where you tick what to remove, and cleans only that. The agent never deletes anything on its own judgment.</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Claude Code</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">macOS</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Python</span>
+              </div>
+              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
+                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+          </a>
+          <a href="https://github.com/ozkayas/hermes-vps-setup-skill" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
+            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                <h3 class="font-semibold text-slate-900 font-mono text-sm">hermes-vps-setup-skill</h3>
+              </div>
+              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Guided, security-first Hermes Agent deployment on a Debian VPS: locked service user, systemd, and a dashboard reachable only through an SSH tunnel." data-tr="Debian VPS üzerine güvenlik öncelikli, rehberli Hermes Agent kurulumu: kilitli servis kullanıcısı, systemd ve sadece SSH tüneliyle erişilen panel.">Guided, security-first Hermes Agent deployment on a Debian VPS: locked service user, systemd, and a dashboard reachable only through an SSH tunnel.</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Codex</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Debian</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">systemd</span>
+              </div>
+              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
+                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+          </a>
+          <a href="https://github.com/ozkayas/llm-wiki-keeper" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
+            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                <h3 class="font-semibold text-slate-900 font-mono text-sm">llm-wiki-keeper</h3>
+              </div>
+              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Builds, queries and lints an LLM-maintained wiki (OKF v0.2), following Andrej Karpathy&#x27;s LLM Wiki pattern." data-tr="Andrej Karpathy&#x27;nin LLM Wiki yaklaşımıyla, bir LLM&#x27;in yönettiği wiki&#x27;yi oluşturur, sorgular ve denetler (OKF v0.2).">Builds, queries and lints an LLM-maintained wiki (OKF v0.2), following Andrej Karpathy&#x27;s LLM Wiki pattern.</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Agent Skill</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Python</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Knowledge Base</span>
+              </div>
+              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
+                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Portfolio Section -->
-    <section id="portfolio" class="py-16 bg-slate-50/50">
+    <section id="portfolio" class="py-16">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <h2 class="text-2xl font-bold text-slate-900 mb-2" data-en="Featured Projects & Live Apps" data-tr="Öne Çıkan Projeler & Canlı Uygulamalar">Featured Projects & Live Apps</h2>
         <p class="text-slate-500 mb-10" data-en="Production mobile apps and engineering projects I've built and shipped" data-tr="Geliştirip canlıya aldığım mobil uygulamalar ve mühendislik projeleri">Production mobile apps and engineering projects I've built and shipped</p>
@@ -439,81 +514,6 @@
             </div>
           </div>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- Open Source / Agent Skills Section -->
-    <section id="open-source" class="py-16">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6">
-        <h2 class="text-2xl font-bold text-slate-900 mb-2" data-en="Open Source Agent Skills" data-tr="Açık Kaynak Agent Skill'leri">Open Source Agent Skills</h2>
-        <p class="text-slate-500 mb-10" data-en="Skills I've published for Claude Code, Codex and other AI coding agents" data-tr="Claude Code, Codex ve diğer yapay zeka kodlama ajanları için yayınladığım skill'ler">Skills I've published for Claude Code, Codex and other AI coding agents</p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <a href="https://github.com/ozkayas/agentic-repo-lint" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
-            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
-                <h3 class="font-semibold text-slate-900 font-mono text-sm">agentic-repo-lint</h3>
-              </div>
-              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Cleanup audit for repos that Claude Code, Codex and Antigravity work in: finds unused skills, duplicate MCP servers, contradicting instructions and stale paths. Reports only, touches nothing." data-tr="Claude Code, Codex ve Antigravity&#x27;nin çalıştığı repolar için temizlik denetimi: kullanılmayan skill&#x27;leri, mükerrer MCP sunucularını, çelişen talimatları ve eskimiş yolları bulur. Sadece raporlar, hiçbir şeye dokunmaz.">Cleanup audit for repos that Claude Code, Codex and Antigravity work in: finds unused skills, duplicate MCP servers, contradicting instructions and stale paths. Reports only, touches nothing.</p>
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Claude Code</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Codex</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">MCP</span>
-              </div>
-              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
-                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </span>
-            </div>
-          </a>
-          <a href="https://github.com/ozkayas/mac-cleanup" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
-            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
-                <h3 class="font-semibold text-slate-900 font-mono text-sm">mac-cleanup</h3>
-              </div>
-              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Scans your Mac with Mole, opens a local report where you tick what to remove, and cleans only that. The agent never deletes anything on its own judgment." data-tr="Mac&#x27;inizi Mole ile tarar, neyin silineceğini işaretlediğiniz yerel bir rapor açar ve sadece onu temizler. Ajan kendi kararıyla hiçbir şey silmez.">Scans your Mac with Mole, opens a local report where you tick what to remove, and cleans only that. The agent never deletes anything on its own judgment.</p>
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Claude Code</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">macOS</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Python</span>
-              </div>
-              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
-                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </span>
-            </div>
-          </a>
-          <a href="https://github.com/ozkayas/hermes-vps-setup-skill" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
-            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
-                <h3 class="font-semibold text-slate-900 font-mono text-sm">hermes-vps-setup-skill</h3>
-              </div>
-              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Guided, security-first Hermes Agent deployment on a Debian VPS: locked service user, systemd, and a dashboard reachable only through an SSH tunnel." data-tr="Debian VPS üzerine güvenlik öncelikli, rehberli Hermes Agent kurulumu: kilitli servis kullanıcısı, systemd ve sadece SSH tüneliyle erişilen panel.">Guided, security-first Hermes Agent deployment on a Debian VPS: locked service user, systemd, and a dashboard reachable only through an SSH tunnel.</p>
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Codex</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Debian</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">systemd</span>
-              </div>
-              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
-                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </span>
-            </div>
-          </a>
-          <a href="https://github.com/ozkayas/llm-wiki-keeper" target="_blank" rel="noopener" class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500 block">
-            <div class="h-full p-5 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 11-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
-                <h3 class="font-semibold text-slate-900 font-mono text-sm">llm-wiki-keeper</h3>
-              </div>
-              <p class="text-sm text-slate-500 mt-2 flex-1" data-en="Builds, queries and lints an LLM-maintained wiki (OKF v0.2), following Andrej Karpathy&#x27;s LLM Wiki pattern." data-tr="Andrej Karpathy&#x27;nin LLM Wiki yaklaşımıyla, bir LLM&#x27;in yönettiği wiki&#x27;yi oluşturur, sorgular ve denetler (OKF v0.2).">Builds, queries and lints an LLM-maintained wiki (OKF v0.2), following Andrej Karpathy&#x27;s LLM Wiki pattern.</p>
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                <span class="text-xs px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium">Agent Skill</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Python</span> <span class="text-xs px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Knowledge Base</span>
-              </div>
-              <span class="inline-flex items-center gap-1 text-sm font-medium text-accent mt-4">
-                <span data-en="View on GitHub" data-tr="GitHub'da Gör">View on GitHub</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </span>
-            </div>
-          </a>
         </div>
       </div>
     </section>
