@@ -125,4 +125,98 @@
   media.addEventListener("change", (e) => {
     if (!savedTheme()) root.classList.toggle("dark", e.matches);
   });
+  // YouTube: latest videos and Shorts from assets/data/youtube.json
+  // (refreshed by scripts/update_youtube.py). Built with DOM APIs so feed
+  // text is never parsed as HTML.
+  const ytVideos = document.getElementById("yt-videos");
+  const ytShorts = document.getElementById("yt-shorts");
+  let ytData = null;
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function ytLang() {
+    try { return localStorage.getItem("lang") === "tr" ? "tr" : "en"; } catch (e) { return "en"; }
+  }
+
+  function ago(iso, lang) {
+    const secs = (new Date(iso).getTime() - Date.now()) / 1000;
+    const units = [["year", 31536000], ["month", 2592000], ["week", 604800], ["day", 86400], ["hour", 3600], ["minute", 60]];
+    const rtf = new Intl.RelativeTimeFormat(lang, { numeric: "auto" });
+    for (const [unit, size] of units) {
+      if (Math.abs(secs) >= size) return rtf.format(Math.round(secs / size), unit);
+    }
+    return rtf.format(0, "minute");
+  }
+
+  function views(n, lang) {
+    if (n == null) return "";
+    const num = new Intl.NumberFormat(lang, { notation: "compact", maximumFractionDigits: 1 }).format(n);
+    return lang === "tr" ? num + " görüntüleme" : num + " views";
+  }
+
+  function playBadge() {
+    const wrap = el("span", "absolute inset-0 flex items-center justify-center bg-black/0 group-hover:bg-black/25 transition-colors");
+    const btn = el("span", "w-12 h-12 rounded-full flex items-center justify-center text-white shadow-lg opacity-0 group-hover:opacity-100 scale-90 group-hover:scale-100 transition-all");
+    btn.style.backgroundColor = "#ff0033";
+    btn.innerHTML = '<svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+    wrap.appendChild(btn);
+    return wrap;
+  }
+
+  function renderYouTube() {
+    if (!ytData) return;
+    const lang = ytLang();
+    const subs = document.getElementById("yt-subs");
+    if (subs && ytData.channel && ytData.channel.subscribers) subs.textContent = ytData.channel.subscribers;
+
+    if (ytVideos && ytData.videos && ytData.videos.length) {
+      ytVideos.replaceChildren(...ytData.videos.map((v) => {
+        const a = el("a", "group block");
+        a.href = v.url; a.target = "_blank"; a.rel = "noopener";
+        const frame = el("div", "relative aspect-video rounded-xl overflow-hidden bg-slate-100 shadow-sm ring-1 ring-black/5");
+        const img = el("img", "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300");
+        img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg";
+        img.alt = v.title; img.loading = "lazy";
+        frame.append(img, playBadge());
+        const title = el("h4", "mt-3 text-sm font-semibold text-slate-900 leading-snug line-clamp-2 group-hover:text-accent transition-colors", v.title);
+        const meta = el("p", "mt-1 text-xs text-slate-500", [views(v.views, lang), ago(v.published, lang)].filter(Boolean).join(" · "));
+        a.append(frame, title, meta);
+        return a;
+      }));
+    }
+
+    if (ytShorts && ytData.shorts && ytData.shorts.length) {
+      ytShorts.replaceChildren(...ytData.shorts.map((v) => {
+        const a = el("a", "group block w-28 sm:w-auto shrink-0 snap-start");
+        a.href = v.url; a.target = "_blank"; a.rel = "noopener";
+        const frame = el("div", "relative aspect-[9/16] rounded-xl overflow-hidden bg-slate-100 shadow-sm ring-1 ring-black/5");
+        const img = el("img", "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300");
+        img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/oar2.jpg";
+        img.onerror = () => { img.onerror = null; img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg"; };
+        img.alt = v.title; img.loading = "lazy";
+        // Shorts covers already carry their own title text, so no overlay here.
+        a.title = v.title;
+        frame.append(img, playBadge());
+        a.appendChild(frame);
+        return a;
+      }));
+    }
+  }
+
+  if (ytVideos || ytShorts) {
+    fetch("assets/data/youtube.json", { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((data) => { ytData = data; renderYouTube(); })
+      .catch(() => {
+        // Feed unavailable: drop the placeholders, keep the channel header and links.
+        if (ytVideos) ytVideos.closest("section").querySelectorAll(".animate-pulse").forEach((n) => n.remove());
+      });
+    // Re-render dates and view counts in the newly selected language.
+    [langBtnDesktop, langBtnMobile].forEach((b) => b.addEventListener("click", () => setTimeout(renderYouTube, 0)));
+  }
 })();

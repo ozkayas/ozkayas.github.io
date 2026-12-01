@@ -59,6 +59,7 @@
 
         <!-- Desktop nav -->
         <div class="hidden md:flex items-center gap-8">
+          <a href="#youtube" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors">YouTube</a>
           <a href="#about" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="About" data-tr="Hakkımda">About</a>
           <a href="#experience" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Experience" data-tr="Deneyim">Experience</a>
           <a href="#open-source" class="nav-link text-sm text-slate-500 hover:text-slate-900 transition-colors" data-en="Open Source" data-tr="Açık Kaynak">Open Source</a>
@@ -89,6 +90,7 @@
       <!-- Mobile nav -->
       <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-slate-100">
         <div class="flex flex-col gap-1 pt-3">
+          <a href="#youtube" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors">YouTube</a>
           <a href="#about" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="About" data-tr="Hakkımda">About</a>
           <a href="#experience" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Experience" data-tr="Deneyim">Experience</a>
           <a href="#open-source" class="mobile-nav-link nav-link px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 rounded-lg transition-colors" data-en="Open Source" data-tr="Açık Kaynak">Open Source</a>
@@ -134,6 +136,49 @@
               </a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YouTube Section (filled from assets/data/youtube.json by main.js) -->
+    <section id="youtube" class="py-16 border-t border-slate-200/60">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5 mb-8">
+          <a href="https://www.youtube.com/@suat.ozkaya" target="_blank" rel="noopener" class="flex items-center gap-4 group">
+            <img src="assets/img/youtube-avatar.jpg" alt="Suat Özkaya YouTube channel" class="w-14 h-14 rounded-full ring-2 ring-offset-2 ring-[#ff0033]">
+            <div>
+              <h2 class="text-2xl font-bold text-slate-900" data-en="On YouTube" data-tr="YouTube'da">On YouTube</h2>
+              <p class="text-sm text-slate-500 mt-0.5">
+                <span class="font-medium text-slate-700 group-hover:text-accent transition-colors">@suat.ozkaya</span>
+                &middot; <span id="yt-subs">12.5K</span> <span data-en="subscribers" data-tr="abone">subscribers</span>
+              </p>
+            </div>
+          </a>
+          <a href="https://www.youtube.com/@suat.ozkaya?sub_confirmation=1" target="_blank" rel="noopener" class="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold text-white shadow-sm hover:opacity-90 transition-opacity" style="background-color:#ff0033">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            <span data-en="Subscribe" data-tr="Abone Ol">Subscribe</span>
+          </a>
+        </div>
+        <p class="text-slate-600 mb-8 max-w-3xl" data-en="Videos in Turkish on engineering with AI: coding agents, Claude Code, open source skills and the tools I build along the way." data-tr="Yapay zekâ ile mühendislik üzerine Türkçe videolar: kodlama ajanları, Claude Code, açık kaynak skill'ler ve bu yolda geliştirdiğim araçlar.">Videos in Turkish on engineering with AI: coding agents, Claude Code, open source skills and the tools I build along the way.</p>
+
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-4" data-en="Latest videos" data-tr="Son videolar">Latest videos</h3>
+        <div id="yt-videos" class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="aspect-video rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="aspect-video rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="aspect-video rounded-xl bg-slate-100 animate-pulse"></div>
+        </div>
+
+        <div class="flex items-center justify-between mt-12 mb-4">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500" data-en="Latest Shorts" data-tr="Son Shorts">Latest Shorts</h3>
+          <a href="https://www.youtube.com/@suat.ozkaya/shorts" target="_blank" rel="noopener" class="text-sm font-medium text-accent hover:text-blue-700 transition-colors" data-en="All Shorts →" data-tr="Tüm Shorts →">All Shorts →</a>
+        </div>
+        <div id="yt-shorts" class="flex sm:grid sm:grid-cols-6 gap-3 overflow-x-auto sm:overflow-visible pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 snap-x">
+          <div class="w-28 sm:w-auto shrink-0 aspect-[9/16] rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="w-28 sm:w-auto shrink-0 aspect-[9/16] rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="w-28 sm:w-auto shrink-0 aspect-[9/16] rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="w-28 sm:w-auto shrink-0 aspect-[9/16] rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="w-28 sm:w-auto shrink-0 aspect-[9/16] rounded-xl bg-slate-100 animate-pulse"></div>
+          <div class="w-28 sm:w-auto shrink-0 aspect-[9/16] rounded-xl bg-slate-100 animate-pulse"></div>
         </div>
       </div>
     </section>

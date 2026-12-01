@@ -1,0 +1,76 @@
+{
+  "channel": {
+    "name": "Suat Özkaya",
+    "handle": "@suat.ozkaya",
+    "url": "https://www.youtube.com/@suat.ozkaya",
+    "subscribers": "12.5K"
+  },
+  "videos": [
+    {
+      "id": "Lbor7aUiBJA",
+      "title": "Büyük dil modeli nedir? | Beyaz Yakalının Yapay Zekâ Rehberi #1",
+      "published": "2026-11-30T15:41:10+00:00",
+      "views": 611,
+      "url": "https://www.youtube.com/watch?v=Lbor7aUiBJA"
+    },
+    {
+      "id": "Sfsskk8fdkc",
+      "title": "Herdr'ın masaüstü uygulaması: terminalden farkı ne?",
+      "published": "2026-11-28T09:00:28+00:00",
+      "views": 5499,
+      "url": "https://www.youtube.com/watch?v=Sfsskk8fdkc"
+    },
+    {
+      "id": "mgpoNecpru0",
+      "title": "Reponuzda biriken çöpü bulan açık kaynak bir yetenek",
+      "published": "2026-11-26T17:55:51+00:00",
+      "views": 1425,
+      "url": "https://www.youtube.com/watch?v=mgpoNecpru0"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "DnXT6_LT2qk",
+      "title": "Herdr'a ajanın kaç saniyedir çalıştığını gösteren modu ajana yazdırdım",
+      "published": "2026-11-30T15:00:37+00:00",
+      "views": 129,
+      "url": "https://www.youtube.com/shorts/DnXT6_LT2qk"
+    },
+    {
+      "id": "WuuinjoHaDs",
+      "title": "Açık kaynak yeteneğimi indirin, hata verirse birlikte düzeltelim",
+      "published": "2026-11-29T15:00:21+00:00",
+      "views": 372,
+      "url": "https://www.youtube.com/shorts/WuuinjoHaDs"
+    },
+    {
+      "id": "Kth1KwQhrhs",
+      "title": "Aynı MCP sunucusu repomda 6 ayrı dosyada tanımlıymış",
+      "published": "2026-11-28T15:00:35+00:00",
+      "views": 493,
+      "url": "https://www.youtube.com/shorts/Kth1KwQhrhs"
+    },
+    {
+      "id": "I7wpZKwF6Y8",
+      "title": "Ajanlarla çalıştığınız reponuzun temizliğe ihtiyacı var",
+      "published": "2026-11-27T15:00:34+00:00",
+      "views": 774,
+      "url": "https://www.youtube.com/shorts/I7wpZKwF6Y8"
+    },
+    {
+      "id": "KFG67Qx8v7M",
+      "title": "Claude, yan panelde Antigravity'yi açtı: Herdr",
+      "published": "2026-11-23T14:30:33+00:00",
+      "views": 1354,
+      "url": "https://www.youtube.com/shorts/KFG67Qx8v7M"
+    },
+    {
+      "id": "LEYZ9C-NK7E",
+      "title": "Beş yapay zekâ ajanı aynı soruyu inceledi: Herdr",
+      "published": "2026-11-22T17:00:19+00:00",
+      "views": 216,
+      "url": "https://www.youtube.com/shorts/LEYZ9C-NK7E"
+    }
+  ],
+  "updated": "2026-12-01T12:23:24Z"
+}
