@@ -2,7 +2,7 @@
 """Refresh assets/data/youtube.json from the channel's public RSS feed.
 
 Run by .github/workflows/youtube.yml on a schedule. Standard library only.
-The feed lists the 15 most recent uploads; links to /shorts/ mark Shorts.
+The feed lists the 15 most recent uploads; Shorts (links to /shorts/) are skipped.
 The subscriber count is scraped from the channel page and is optional:
 if it can't be read, the previous value is kept.
 """
@@ -17,7 +17,6 @@ from pathlib import Path
 CHANNEL_ID = "UCU0XSqz_hWLJbmlr7kCmvAg"
 HANDLE = "@suat.ozkaya"
 MAX_VIDEOS = 3
-MAX_SHORTS = 6
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "youtube.json"
 
 NS = {
@@ -36,7 +35,7 @@ def fetch(url: str) -> bytes:
 
 def parse_feed(xml: bytes):
     root = ET.fromstring(xml)
-    videos, shorts = [], []
+    videos = []
     for entry in root.findall("a:entry", NS):
         vid = entry.findtext("yt:videoId", namespaces=NS)
         link = entry.find("a:link[@rel='alternate']", NS)
@@ -49,11 +48,9 @@ def parse_feed(xml: bytes):
             "views": int(stats.get("views")) if stats is not None and stats.get("views") else None,
             "url": href,
         }
-        if "/shorts/" in href:
-            shorts.append(item)
-        else:
+        if "/shorts/" not in href:
             videos.append(item)
-    return videos[:MAX_VIDEOS], shorts[:MAX_SHORTS]
+    return videos[:MAX_VIDEOS]
 
 
 def subscriber_count():
@@ -69,8 +66,8 @@ def subscriber_count():
 
 
 def main() -> int:
-    videos, shorts = parse_feed(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"))
-    if not videos and not shorts:
+    videos = parse_feed(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"))
+    if not videos:
         print("feed returned no entries; leaving the data file untouched", file=sys.stderr)
         return 1
 
@@ -86,13 +83,12 @@ def main() -> int:
             "subscribers": subscriber_count() or previous.get("channel", {}).get("subscribers"),
         },
         "videos": videos,
-        "shorts": shorts,
     }
     # View counts change on every run; rewriting the file for those alone
     # would make each scheduled run a commit. Write only when the set of
     # videos, a title, or the subscriber count changed (views refresh then).
     def signature(d):
-        items = [(v.get("id"), v.get("title")) for v in d.get("videos", []) + d.get("shorts", [])]
+        items = [(v.get("id"), v.get("title")) for v in d.get("videos", [])]
         return items, d.get("channel", {}).get("subscribers")
 
     if previous and signature(previous) == signature(data):
@@ -101,7 +97,7 @@ def main() -> int:
     data["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"wrote {len(videos)} videos, {len(shorts)} shorts, subscribers={data['channel']['subscribers']}")
+    print(f"wrote {len(videos)} videos, subscribers={data['channel']['subscribers']}")
     return 0
 
 

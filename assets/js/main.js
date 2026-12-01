@@ -125,11 +125,10 @@
   media.addEventListener("change", (e) => {
     if (!savedTheme()) root.classList.toggle("dark", e.matches);
   });
-  // YouTube: latest videos and Shorts from assets/data/youtube.json
+  // YouTube: latest long-form videos from assets/data/youtube.json
   // (refreshed by scripts/update_youtube.py). Built with DOM APIs so feed
   // text is never parsed as HTML.
   const ytVideos = document.getElementById("yt-videos");
-  const ytShorts = document.getElementById("yt-shorts");
   let ytData = null;
 
   function el(tag, className, text) {
@@ -189,26 +188,9 @@
         return a;
       }));
     }
-
-    if (ytShorts && ytData.shorts && ytData.shorts.length) {
-      ytShorts.replaceChildren(...ytData.shorts.map((v) => {
-        const a = el("a", "group block w-28 sm:w-auto shrink-0 snap-start");
-        a.href = v.url; a.target = "_blank"; a.rel = "noopener";
-        const frame = el("div", "relative aspect-[9/16] rounded-xl overflow-hidden bg-slate-100 shadow-sm ring-1 ring-black/5");
-        const img = el("img", "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300");
-        img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/oar2.jpg";
-        img.onerror = () => { img.onerror = null; img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg"; };
-        img.alt = v.title; img.loading = "lazy";
-        // Shorts covers already carry their own title text, so no overlay here.
-        a.title = v.title;
-        frame.append(img, playBadge());
-        a.appendChild(frame);
-        return a;
-      }));
-    }
   }
 
-  if (ytVideos || ytShorts) {
+  if (ytVideos) {
     fetch("assets/data/youtube.json", { cache: "no-cache" })
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((data) => { ytData = data; renderYouTube(); })
