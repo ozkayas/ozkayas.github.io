@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!--
+  suat.dev/kanji-run: the one link for friends of the game Kanji Run.
+
+  THE SWITCH is data-open in the next line. It names the stores that have the game:
+    data-open=""             no store yet: both say "coming soon", no link
+    data-open="ios"          App Store open, Google Play "coming soon"
+    data-open="ios android"  both open
+-->
+<html lang="en" data-open="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanji Run</title>
+<meta name="description" content="Kanji has never been this exciting. Run to the gate with the right meaning.">
+<link rel="canonical" href="https://suat.dev/kanji-run">
+<meta name="theme-color" content="#f2582c">
+<link rel="icon" href="assets/kanji-run/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/kanji-run/icon-180.png">
+<!-- The preview in chats. Chats read it without a language, so it is English. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kanji Run">
+<meta property="og:title" content="Kanji Run">
+<meta property="og:description" content="Kanji has never been this exciting. Run to the gate with the right meaning.">
+<meta property="og:url" content="https://suat.dev/kanji-run">
+<meta property="og:image" content="https://suat.dev/assets/kanji-run/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kanji Run. Kanji has never been this exciting.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Rounded;font-weight:800;font-display:swap;src:url(assets/kanji-run/rounded.woff2) format("woff2");unicode-range:U+0-DFF,U+1E00-1EFF,U+2000-22FF}
+@font-face{font-family:Rounded;font-weight:800;font-display:swap;src:url(assets/kanji-run/rounded-th.woff2) format("woff2");unicode-range:U+E00-E7F}
+@font-face{font-family:Rounded;font-weight:800;font-display:swap;src:url(assets/kanji-run/rounded-ko.woff2) format("woff2");unicode-range:U+AC00-D7A3}
+:root{
+  --red-top:#f2582c;--red:#d8351f;--ring:#f6713d;--edge:#9c1f1c;--cream:#fff0c4;--ink:#4a1512;
+  --edge-of-page:max(20px,calc((100vw - 1080px)/2));
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--cream)}
+body{font:400 18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink)}
+h1,h2,h3,.slogan,.store{font-family:Rounded,ui-rounded,system-ui,sans-serif;font-weight:800;text-wrap:balance}
+a:focus-visible,select:focus-visible,.shots:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+
+.top{background:linear-gradient(var(--red-top),var(--red));color:#fff;overflow:hidden;overflow:clip;padding:32px 0 44px}
+.hero{padding:0 var(--edge-of-page);display:grid;justify-items:center;text-align:center}
+.words{width:100%}
+.icon{width:112px;height:112px;border-radius:22.5%;display:block;box-shadow:0 5px 0 var(--edge)}
+h1{font-size:clamp(52px,15vw,64px);line-height:1;margin:20px 0 12px;text-shadow:0 5px 0 var(--edge)}
+.slogan{font-size:clamp(23px,6.6vw,30px);line-height:1.3;text-shadow:0 2px 0 var(--edge)}
+.slogan span,.hook span,.shots h3 span{display:block}
+
+.stores{display:flex;flex-direction:column;gap:18px;max-width:340px;margin:26px auto 0}
+.store{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:76px;padding:10px 24px 12px;
+  border-radius:38px;text-decoration:none;line-height:1.25;background:#fff;color:#c42c18;box-shadow:0 7px 0 var(--edge)}
+.store b{font-size:27px;font-weight:800}
+.store small{font-size:15px;color:var(--edge)}
+a.store{transition:transform .1s,box-shadow .1s}
+a.store:hover{background:#fff8e4}
+a.store:active{transform:translateY(5px);box-shadow:0 2px 0 var(--edge)}
+/* Not open yet: a flat label, nothing to press. */
+.soon{background:var(--cream);box-shadow:none}
+.soon b{font-size:25px}
+/* The store of the other kind of phone, once the script knows the visitor's. */
+.store.other{min-height:0;align-self:center;flex-direction:row;flex-wrap:wrap;gap:0 10px;align-items:baseline;padding:8px 20px 10px;
+  background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.store.other b,.store.other small{font-size:19px;color:#fff}
+a.store.other:hover{background:#0002}
+.soon.other{box-shadow:none}
+html:not([data-open~=ios]) a.ios,html[data-open~=ios] p.ios,
+html:not([data-open~=android]) a.android,html[data-open~=android] p.android{display:none}
+
+.shots{list-style:none;display:flex;gap:20px;margin-top:44px;padding:4px max(20px,calc((100vw - 1080px)/2)) 24px;
+  overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;position:relative}
+.shots li{flex:0 0 min(64vw,250px);scroll-snap-align:start;display:flex;flex-direction:column;justify-content:flex-end;text-align:center}
+.shots h3{font-size:19px;line-height:1.3;margin-bottom:14px;text-shadow:0 1px 0 var(--edge)}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:1206/2622;border:4px solid #fff;border-radius:26px;background:#2b2458;
+  box-shadow:0 6px 0 var(--edge)}
+
+.about{padding:48px var(--edge-of-page) 56px}
+.about>*{max-width:660px}
+h2.hook{font-size:clamp(24px,6.4vw,32px);line-height:1.35;color:#c42c18;margin-bottom:16px}
+.about p+p{margin-top:14px}
+footer{padding:28px var(--edge-of-page) 40px;border-top:2px solid #eed79a;font-size:16px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+footer a{color:#a8230f;padding:10px 0;text-underline-offset:3px}
+footer label{display:flex;gap:10px;align-items:center}
+footer label[hidden]{display:none}
+select{font:inherit;color:inherit;background:#fff;border:2px solid #dcb965;border-radius:12px;padding:8px 10px;max-width:60vw}
+.marks{margin-top:18px;font-size:13px;color:#7a4a3a}
+:lang(th) .slogan,:lang(th) .shots h3{line-height:1.5}
+:lang(th) .soon:not(.other) b{line-height:1.5;margin-top:5px}
+:lang(th) .hook{line-height:1.6}
+:lang(ko){word-break:keep-all}
+
+@media (min-width:800px){
+  .top{padding:48px 0 56px}
+  /* Like the banner of the store: words on the left, the picture in its ring on the right. */
+  .hero{grid-template-columns:1fr 400px;column-gap:40px;justify-items:start;text-align:left;align-items:center}
+  .words{grid-area:1/1}
+  .ring{grid-area:1/2;justify-self:end;width:400px;height:400px;border-radius:50%;background:var(--ring);display:grid;place-items:center}
+  .icon{width:256px;height:256px;box-shadow:0 9px 0 var(--edge)}
+  .hero h1{font-size:104px;margin:0 0 20px;text-shadow:0 8px 0 var(--edge)}
+  .slogan{font-size:36px;text-shadow:0 3px 0 var(--edge)}
+  .stores{flex-direction:row;max-width:none;margin:36px 0 0;align-items:center}
+  .store:not(.other){min-width:236px}
+  .shots{margin-top:56px}
+  .about{padding-top:64px;padding-bottom:64px;display:grid;grid-template-columns:5fr 6fr;column-gap:56px}
+  .about p{grid-column:2}
+  .hook{grid-row:1/4}
+}
+@media (min-width:1080px){
+  .shots{gap:28px;overflow:visible;justify-content:center}
+  .shots li{flex:0 1 249px}
+}
+@media (min-width:800px) and (max-width:1079px){
+  .hero{grid-template-columns:1fr 300px}
+  .ring{width:300px;height:300px}
+  .icon{width:190px;height:190px}
+  .hero h1{font-size:80px}
+  .slogan{font-size:28px}
+  .stores{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){a.store{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="hero">
+    <div class="ring"><img class="icon" src="assets/kanji-run/icon.svg" width="256" height="256" alt=""></div>
+    <div class="words">
+      <h1>Kanji Run</h1>
+      <p class="slogan" data-lines="hero"><span>Kanji has never</span> <span>been this exciting</span></p>
+      <div class="stores">
+        <a class="store ios" href="https://apps.apple.com/app/id6851320146"><small>iPhone · iPad</small> <b>App Store</b></a>
+        <p class="store ios soon"><small>App Store</small> <b data-text="soon">Coming soon</b></p>
+        <a class="store android" href="https://play.google.com/store/apps/details?id=dev.suat.kanjirun"><small>Android</small> <b>Google Play</b></a>
+        <p class="store android soon"><small>Google Play</small> <b data-text="soon">Coming soon</b></p>
+      </div>
+    </div>
+  </div>
+  <ul class="shots">
+    <li><h3 data-lines="gates"><span>Read the kanji,</span> <span>pick the right gate</span></h3><img data-shot="gates" src="assets/kanji-run/en-gates.webp" width="540" height="1174" loading="lazy" alt=""></li>
+    <li><h3 data-lines="streak"><span>Keep your streak,</span> <span>score up to 3×</span></h3><img data-shot="streak" src="assets/kanji-run/en-streak.webp" width="540" height="1174" loading="lazy" alt=""></li>
+    <li><h3 data-lines="onigiri"><span>Catch the onigiri,</span> <span>win back a life</span></h3><img data-shot="onigiri" src="assets/kanji-run/en-onigiri.webp" width="540" height="1174" loading="lazy" alt=""></li>
+    <li><h3 data-lines="list"><span>See your progress</span> <span>on every kanji</span></h3><img data-shot="list" src="assets/kanji-run/en-list.webp" width="540" height="1174" loading="lazy" alt=""></li>
+  </ul>
+</div>
+<section class="about">
+  <h2 class="hook" data-lines="hook"><span>A kanji appears.</span> <span>Three gates come closer.</span> <span>Which one has the right meaning?</span></h2>
+  <p data-text="about">Kanji Run is a running game for practising Japanese characters. Race down a snowy street, change lanes, jump over barrels, collect coins and go through the gate with the right answer. Every right answer makes the run a little faster.</p>
+  <p data-text="offline">No account needed, and you can play offline.</p>
+  <p data-text="ads">The game is free and shows ads. When you run out of lives, you can choose to watch an ad and carry on, once per run.</p>
+</section>
+</main>
+<footer>
+  <nav>
+    <a href="https://suat.dev/kanji-run-privacy-policy.html" data-text="privacy">Privacy policy</a>
+    <a href="https://suat.dev/kanji-run-support.html" data-text="support" id="support">Support</a>
+    <label hidden><span data-text="language">Language</span> <select id="language"></select></label>
+  </nav>
+  <p class="marks" lang="en">App Store, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. Android and Google Play are trademarks of Google LLC.</p>
+</footer>
+<script>
+// Without this script the page is English and shows both stores. It sends nothing anywhere and stores nothing.
+(() => {
+  const texts = {
+    en: {"own": "English", "soon": "Coming soon", "short": "Kanji has never been this exciting. Run to the gate with the right meaning.", "hook": ["A kanji appears.", "Three gates come closer.", "Which one has the right meaning?"], "about": "Kanji Run is a running game for practising Japanese characters. Race down a snowy street, change lanes, jump over barrels, collect coins and go through the gate with the right answer. Every right answer makes the run a little faster.", "offline": "No account needed, and you can play offline.", "ads": "The game is free and shows ads. When you run out of lives, you can choose to watch an ad and carry on, once per run.", "language": "Language", "privacy": "Privacy policy", "support": "Support", "hero": ["Kanji has never", "been this exciting"], "gates": ["Read the kanji,", "pick the right gate"], "streak": ["Keep your streak,", "score up to 3×"], "onigiri": ["Catch the onigiri,", "win back a life"], "list": ["See your progress", "on every kanji"]},
+    tr: {"own": "Türkçe", "soon": "Çok yakında", "short": "Kanji hiç bu kadar heyecanlı olmamıştı. Koş, oku, doğru anlamın kapısından geç.", "hook": ["Bir kanji beliriyor.", "Üç kapı yaklaşıyor.", "Doğru anlam hangisinde?"], "about": "Kanji Run, Japonca karakterleri çalışmak için bir koşu oyunu. Karlı bir sokakta koş, şerit değiştir, fıçıların üstünden atla, para topla ve doğru cevabın yazdığı kapıdan geç. Her doğru cevapta koşu biraz daha hızlanır.", "offline": "Hesap gerekmez, internetsiz de oynanır.", "ads": "Oyun ücretsizdir ve reklam gösterir. Canların bitince istersen bir reklam izleyip koşuya devam edebilirsin; bu, koşu başına bir kez olur.", "language": "Dil", "privacy": "Gizlilik politikası", "support": "Destek", "hero": ["Kanji hiç bu kadar", "heyecanlı olmamıştı"], "gates": ["Kanjiyi oku,", "doğru kapıyı seç"], "streak": ["Seriyi sürdür,", "3 katına kadar puan al"], "onigiri": ["Onigiriyi yakala,", "canını geri al"], "list": ["Her kanjide", "ilerlemeni gör"]},
+    id: {"own": "Bahasa Indonesia", "soon": "Segera hadir", "short": "Kanji belum pernah seseru ini. Lari ke gerbang dengan arti yang benar.", "hook": ["Sebuah kanji muncul.", "Tiga gerbang mendekat.", "Mana yang menunjukkan arti yang benar?"], "about": "Kanji Run adalah game lari untuk berlatih kanji bahasa Jepang. Berlarilah di jalanan bersalju, pindah jalur, lompati tong, kumpulkan koin, dan lewati gerbang dengan jawaban yang benar. Setiap jawaban benar membuat larimu sedikit lebih cepat.", "offline": "Tidak perlu akun, dan bisa dimainkan offline.", "ads": "Game ini gratis dan menampilkan iklan. Saat nyawamu habis, kamu bisa memilih menonton iklan untuk lanjut berlari, satu kali dalam setiap permainan.", "language": "Bahasa", "privacy": "Kebijakan privasi", "support": "Bantuan", "hero": ["Kanji belum pernah", "seseru ini"], "gates": ["Baca kanjinya,", "pilih gerbang yang benar"], "streak": ["Benar beruntun,", "skor hingga 3×"], "onigiri": ["Tangkap onigiri,", "rebut kembali nyawamu"], "list": ["Lihat kemajuanmu", "di setiap kanji"]},
+    cs: {"own": "Čeština", "soon": "Již brzy", "short": "Kandži ještě nikdy nebylo tak napínavé. Proběhni bránou se správným významem.", "hook": ["Objeví se znak kandži.", "Blíží se tři brány.", "Na které je správný význam?"], "about": "Kanji Run je běžecká hra na procvičování japonských znaků. Uháněj zasněženou ulicí, měň pruhy, přeskakuj sudy, sbírej mince a probíhej bránou se správnou odpovědí. S každou správnou odpovědí se běh o něco zrychlí.", "offline": "Nepotřebuješ účet a hrát můžeš i offline.", "ads": "Hra je zdarma a zobrazuje reklamy. Když ti dojdou životy, můžeš si přehrát reklamu a pokračovat, jednou za běh.", "language": "Jazyk", "privacy": "Zásady ochrany osobních údajů", "support": "Podpora", "hero": ["Kandži ještě nikdy", "nebylo tak napínavé"], "gates": ["Přečti kandži,", "vyber správnou bránu"], "streak": ["Udrž si sérii,", "až 3× víc bodů"], "onigiri": ["Chyť onigiri,", "získej život zpět"], "list": ["Sleduj svůj pokrok", "u každého kandži"]},
+    de: {"own": "Deutsch", "soon": "Bald verfügbar", "short": "So spannend waren Kanji noch nie. Lauf durchs Tor mit der richtigen Bedeutung.", "hook": ["Ein Kanji erscheint.", "Drei Tore kommen näher.", "Auf welchem steht die richtige Bedeutung?"], "about": "Kanji Run ist ein Laufspiel, mit dem du japanische Schriftzeichen übst. Renn eine verschneite Straße entlang, wechsle die Spur, spring über Fässer, sammle Münzen und lauf durch das Tor mit der richtigen Antwort. Mit jeder richtigen Antwort wird der Lauf ein bisschen schneller.", "offline": "Kein Konto nötig, auch offline spielbar.", "ads": "Das Spiel ist kostenlos und zeigt Werbung. Sind alle Leben weg, kannst du dir auf Wunsch eine Werbung ansehen und weiterlaufen, einmal pro Lauf.", "language": "Sprache", "privacy": "Datenschutzerklärung", "support": "Hilfe", "hero": ["So spannend", "waren Kanji noch nie"], "gates": ["Lies das Kanji,", "nimm das richtige Tor"], "streak": ["Halte deine Serie,", "hol bis zu 3× Punkte"], "onigiri": ["Fang das Onigiri,", "hol dir ein Leben zurück"], "list": ["Dein Fortschritt", "bei jedem Kanji"]},
+    es: {"own": "Español", "soon": "Próximamente", "short": "Los kanji nunca habían sido tan emocionantes. ¡Corre hacia su significado!", "hook": ["Aparece un kanji.", "Se acercan tres puertas.", "¿Cuál tiene el significado correcto?"], "about": "Kanji Run es un juego de correr para practicar caracteres japoneses. Corre por una calle nevada, cambia de carril, salta barriles, recoge monedas y cruza la puerta con la respuesta correcta. Con cada acierto, la carrera va un poco más rápido.", "offline": "No necesitas cuenta y puedes jugar sin conexión.", "ads": "El juego es gratis y contiene anuncios. Cuando te quedas sin vidas, puedes elegir ver un anuncio y seguir, una vez por carrera.", "language": "Idioma", "privacy": "Política de privacidad", "support": "Ayuda", "hero": ["Los kanji nunca habían", "sido tan emocionantes"], "gates": ["Lee el kanji,", "elige bien la puerta"], "streak": ["Mantén la racha,", "gana hasta el triple"], "onigiri": ["Atrapa el onigiri,", "recupera una vida"], "list": ["Mira tu progreso", "en cada kanji"]},
+    fr: {"own": "Français", "soon": "Bientôt disponible", "short": "Les kanji n’ont jamais été aussi palpitants. Trouvez le sens, passez la porte !", "hook": ["Un kanji apparaît.", "Trois portes approchent.", "Laquelle indique son sens ?"], "about": "Kanji Run est un jeu où l’on court pour travailler les caractères japonais. Foncez dans une rue enneigée, changez de voie, sautez par-dessus les tonneaux, ramassez des pièces et passez la porte de la bonne réponse. À chaque bonne réponse, la course s’accélère un peu.", "offline": "Aucun compte nécessaire, et le jeu fonctionne hors ligne.", "ads": "Le jeu est gratuit et affiche des publicités. Quand vous n’avez plus de vies, vous pouvez choisir de regarder une pub et de continuer, une fois par course.", "language": "Langue", "privacy": "Politique de confidentialité", "support": "Assistance", "hero": ["Les kanji n’ont jamais", "été aussi palpitants"], "gates": ["Lisez le kanji,", "passez la bonne porte"], "streak": ["Gardez votre série,", "jusqu’à 3× plus de points"], "onigiri": ["Attrapez l’onigiri,", "récupérez une vie"], "list": ["Suivez vos progrès", "pour chaque kanji"]},
+    it: {"own": "Italiano", "soon": "Prossimamente", "short": "I kanji non sono mai stati così avvincenti. Corri verso il significato giusto.", "hook": ["Appare un kanji.", "Tre porte si avvicinano.", "Quale ha il significato giusto?"], "about": "Kanji Run è un gioco di corsa per esercitarsi con i caratteri giapponesi. Sfreccia lungo una strada innevata, cambia corsia, salta i barili, raccogli monete e passa per la porta con la risposta giusta. A ogni risposta giusta la corsa accelera un po’.", "offline": "Nessun account richiesto, e si gioca anche offline.", "ads": "Il gioco è gratuito e contiene annunci. Quando finisci le vite, puoi scegliere di guardare un annuncio e continuare, una volta per corsa.", "language": "Lingua", "privacy": "Informativa sulla privacy", "support": "Assistenza", "hero": ["I kanji non sono mai", "stati così avvincenti"], "gates": ["Leggi il kanji,", "scegli la porta giusta"], "streak": ["Continua la serie,", "punti fino a 3×"], "onigiri": ["Prendi l’onigiri,", "recupera una vita"], "list": ["Guarda i progressi", "per ogni kanji"]},
+    hu: {"own": "Magyar", "soon": "Hamarosan", "short": "A kandzsi még sosem volt ilyen izgalmas. Fuss át a helyes jelentés kapuján.", "hook": ["Megjelenik egy kandzsi.", "Három kapu közeledik.", "Melyiken áll a helyes jelentés?"], "about": "A Kanji Run futós játék a japán írásjegyek gyakorlásához. Száguldj végig egy havas utcán, válts sávot, ugorj át a hordókon, gyűjtsd az érméket, és fuss át azon a kapun, amelyen a helyes válasz áll. Minden jó válasszal egy kicsit gyorsabb lesz a futás.", "offline": "Nem kell fiók, és offline is játszhatsz.", "ads": "A játék ingyenes, és reklámokat tartalmaz. Ha elfogynak az életeid, megnézhetsz egy reklámot, és folytathatod a futást, futásonként egyszer.", "language": "Nyelv", "privacy": "Adatvédelmi irányelvek", "support": "Támogatás", "hero": ["A kandzsi még sosem", "volt ilyen izgalmas"], "gates": ["Olvasd el a kandzsit,", "válaszd a jó kaput"], "streak": ["Tartsd a sorozatot,", "akár 3× annyi pont"], "onigiri": ["Kapd el az onigirit,", "visszakapsz egy életet"], "list": ["Lásd, hogyan haladsz", "az egyes kandzsikkal"]},
+    nl: {"own": "Nederlands", "soon": "Binnenkort", "short": "Kanji was nog nooit zo spannend. Ren door de poort met de juiste betekenis.", "hook": ["Er verschijnt een kanji.", "Drie poorten komen dichterbij.", "Op welke staat de juiste betekenis?"], "about": "Kanji Run is een rengame waarmee je Japanse karakters oefent. Ren door een besneeuwde straat, wissel van baan, spring over tonnen, verzamel munten en ga door de poort met het goede antwoord. Bij elk goed antwoord gaat de run een tikje sneller.", "offline": "Geen account nodig en ook offline te spelen.", "ads": "Het spel is gratis en bevat advertenties. Zijn je levens op? Dan kun je ervoor kiezen een advertentie te bekijken en verder te rennen, één keer per run.", "language": "Taal", "privacy": "Privacybeleid", "support": "Ondersteuning", "hero": ["Kanji was nog nooit", "zo spannend"], "gates": ["Lees de kanji,", "kies de juiste poort"], "streak": ["Houd je reeks vast,", "scoor tot 3× zoveel"], "onigiri": ["Vang de onigiri,", "win een leven terug"], "list": ["Bekijk je voortgang", "bij elke kanji"]},
+    pl: {"own": "Polski", "soon": "Już wkrótce", "short": "Takich emocji z kanji jeszcze nie było. Biegnij do bramy z właściwym znaczeniem.", "hook": ["Pojawia się znak kanji.", "Zbliżają się trzy bramy.", "Na której jest właściwe znaczenie?"], "about": "Kanji Run to gra biegowa do ćwiczenia japońskich znaków. Pędź zaśnieżoną ulicą, zmieniaj tory, przeskakuj beczki, zbieraj monety i przebiegaj przez bramę z właściwą odpowiedzią. Z każdą dobrą odpowiedzią bieg trochę przyspiesza.", "offline": "Nie potrzebujesz konta, a grać możesz też offline.", "ads": "Gra jest darmowa i wyświetla reklamy. Gdy skończą ci się życia, możesz obejrzeć reklamę i grać dalej, raz w każdym biegu.", "language": "Język", "privacy": "Polityka prywatności", "support": "Pomoc", "hero": ["Takich emocji z kanji", "jeszcze nie było"], "gates": ["Odczytaj znak,", "wybierz dobrą bramę"], "streak": ["Utrzymaj serię,", "do 3× więcej punktów"], "onigiri": ["Złap onigiri,", "odzyskaj życie"], "list": ["Śledź postępy", "przy każdym kanji"]},
+    pt: {"own": "Português (Brasil)", "soon": "Em breve", "short": "Kanji nunca foi tão emocionante. Corra até o portão com o significado certo.", "hook": ["Um kanji aparece.", "Três portões se aproximam.", "Qual deles tem o significado certo?"], "about": "Kanji Run é um jogo de corrida para praticar os caracteres japoneses. Corra por uma rua coberta de neve, troque de faixa, pule barris, junte moedas e passe pelo portão com a resposta certa. A cada acerto, a corrida fica um pouco mais rápida.", "offline": "Não precisa de conta e dá para jogar offline.", "ads": "O jogo é gratuito e exibe anúncios. Quando suas vidas acabarem, você pode assistir a um anúncio e continuar, uma vez por corrida.", "language": "Idioma", "privacy": "Política de privacidade", "support": "Suporte", "hero": ["Kanji nunca foi", "tão emocionante"], "gates": ["Leia o kanji,", "ache o portão certo"], "streak": ["Mantenha a sequência,", "até o triplo de pontos"], "onigiri": ["Pegue o onigiri,", "recupere uma vida"], "list": ["Veja seu progresso", "em cada kanji"]},
+    ro: {"own": "Română", "soon": "În curând", "short": "Kanji n-a fost niciodată atât de palpitant. Treci prin poarta cu sensul corect.", "hook": ["Apare un kanji.", "Trei porți se apropie.", "Care dintre ele arată sensul corect?"], "about": "Kanji Run este un joc de alergare în care exersezi caracterele japoneze. Gonește pe o stradă ninsă, schimbă banda, sari peste butoaie, adună monede și treci prin poarta cu răspunsul corect. Cu fiecare răspuns corect, cursa devine puțin mai rapidă.", "offline": "Nu ai nevoie de cont, iar jocul merge și offline.", "ads": "Jocul este gratuit și afișează reclame. Când rămâi fără vieți, poți alege să vezi o reclamă și să continui, o singură dată pe cursă.", "language": "Limbă", "privacy": "Politica de confidențialitate", "support": "Asistență", "hero": ["Kanji n-a fost niciodată", "atât de palpitant"], "gates": ["Citește semnul,", "alege poarta corectă"], "streak": ["Păstrează seria,", "până la puncte triple"], "onigiri": ["Prinde un onigiri,", "recâștigă o viață"], "list": ["Vezi-ți progresul", "la fiecare kanji"]},
+    sv: {"own": "Svenska", "soon": "Kommer snart", "short": "Kanji har aldrig varit så här spännande. Spring genom porten med rätt betydelse.", "hook": ["Ett kanjitecken visas.", "Tre portar närmar sig.", "Vilken har rätt betydelse?"], "about": "Kanji Run är ett löparspel där du övar på japanska skrivtecken. Spring längs en snöig gata, byt fil, hoppa över tunnor, samla mynt och ta porten med rätt svar. För varje rätt svar går det lite fortare.", "offline": "Inget konto behövs, och du kan spela offline.", "ads": "Spelet är gratis och visar annonser. När liven är slut kan du välja att se en annons och springa vidare, en gång per runda.", "language": "Språk", "privacy": "Integritetspolicy", "support": "Support", "hero": ["Kanji har aldrig varit", "så här spännande"], "gates": ["Läs kanjitecknet,", "välj rätt port"], "streak": ["Håll sviten vid liv,", "få upp till 3× poäng"], "onigiri": ["Fånga onigirin,", "vinn tillbaka ett liv"], "list": ["Se dina framsteg", "för varje tecken"]},
+    vi: {"own": "Tiếng Việt", "soon": "Sắp ra mắt", "short": "Kanji chưa bao giờ hấp dẫn đến thế. Hãy chạy qua cổng ghi đúng nghĩa.", "hook": ["Một chữ kanji hiện ra.", "Ba cánh cổng đang đến gần.", "Cổng nào ghi đúng nghĩa?"], "about": "Kanji Run là trò chơi chạy giúp bạn luyện chữ kanji trong tiếng Nhật. Hãy lao đi trên con phố phủ tuyết, đổi làn, nhảy qua những thùng gỗ, nhặt xu và chạy qua cổng có đáp án đúng. Mỗi câu trả lời đúng lại khiến bạn chạy nhanh hơn một chút.", "offline": "Không cần tài khoản, chơi được cả khi không có internet.", "ads": "Trò chơi miễn phí và có quảng cáo. Khi không còn mạng sống nào, bạn có thể chọn xem quảng cáo để chạy tiếp, mỗi lượt chạy một lần.", "language": "Ngôn ngữ", "privacy": "Chính sách quyền riêng tư", "support": "Hỗ trợ", "hero": ["Kanji chưa bao giờ", "hấp dẫn đến thế"], "gates": ["Đọc chữ kanji,", "chọn đúng cổng"], "streak": ["Giữ chuỗi đúng,", "điểm tăng tới 3 lần"], "onigiri": ["Bắt lấy onigiri,", "giành lại một mạng"], "list": ["Xem tiến độ", "của từng chữ kanji"]},
+    el: {"own": "Ελληνικά", "soon": "Έρχεται σύντομα", "short": "Τα κάντζι δεν ήταν ποτέ τόσο συναρπαστικά. Τρέξε στην πύλη με τη σωστή σημασία.", "hook": ["Εμφανίζεται ένα κάντζι.", "Τρεις πύλες πλησιάζουν.", "Ποια έχει τη σωστή σημασία;"], "about": "Το Kanji Run είναι ένα παιχνίδι τρεξίματος για εξάσκηση στους ιαπωνικούς χαρακτήρες. Τρέξε σε έναν χιονισμένο δρόμο, άλλαξε λωρίδα, πήδα πάνω από βαρέλια, μάζεψε νομίσματα και πέρασε από την πύλη με τη σωστή απάντηση. Με κάθε σωστή απάντηση τρέχεις λίγο πιο γρήγορα.", "offline": "Δεν χρειάζεσαι λογαριασμό και μπορείς να παίξεις και εκτός σύνδεσης.", "ads": "Το παιχνίδι είναι δωρεάν και εμφανίζει διαφημίσεις. Όταν τελειώσουν οι ζωές σου, μπορείς να δεις μια διαφήμιση και να συνεχίσεις, μία φορά ανά διαδρομή.", "language": "Γλώσσα", "privacy": "Πολιτική απορρήτου", "support": "Υποστήριξη", "hero": ["Τα κάντζι δεν ήταν", "ποτέ τόσο συναρπαστικά"], "gates": ["Διάβασε το κάντζι,", "βρες τη σωστή πύλη"], "streak": ["Κράτα το σερί,", "πάρε έως 3× βαθμούς"], "onigiri": ["Πιάσε το ονιγκίρι,", "πάρε πίσω μια ζωή"], "list": ["Δες την πρόοδό σου", "σε κάθε κάντζι"]},
+    ru: {"own": "Русский", "soon": "Скоро", "short": "Кандзи ещё никогда так не увлекали. Бегите в ворота с верным значением.", "hook": ["На экране появляется кандзи.", "Приближаются трое ворот.", "На каких из них верное значение?"], "about": "Kanji Run — это раннер для тех, кто учит японские иероглифы. Мчитесь по заснеженной улице, меняйте дорожки, перепрыгивайте через бочки, собирайте монеты и пробегайте через ворота с правильным ответом. С каждым верным ответом темп немного растёт.", "offline": "Аккаунт не нужен, играть можно и без интернета.", "ads": "Игра бесплатная, в ней есть реклама. Когда жизни закончатся, можно по желанию посмотреть рекламу и продолжить — один раз за забег.", "language": "Язык", "privacy": "Политика конфиденциальности", "support": "Поддержка", "hero": ["Кандзи ещё никогда", "так не увлекали"], "gates": ["Прочтите кандзи,", "выберите верные ворота"], "streak": ["Держите серию,", "до 3× больше очков"], "onigiri": ["Поймайте онигири,", "верните жизнь"], "list": ["Следите за прогрессом", "по каждому кандзи"]},
+    uk: {"own": "Українська", "soon": "Незабаром", "short": "Кандзі ще ніколи так не захоплювали. Біжіть у ворота з правильним значенням.", "hook": ["На екрані з’являється кандзі.", "Наближаються троє воріт.", "На яких із них правильне значення?"], "about": "Kanji Run — це ранер для тих, хто вивчає японські ієрогліфи. Мчіть засніженою вулицею, змінюйте доріжки, перестрибуйте через бочки, збирайте монети й пробігайте крізь ворота з правильною відповіддю. З кожною правильною відповіддю темп трохи зростає.", "offline": "Обліковий запис не потрібен, грати можна й без інтернету.", "ads": "Гра безкоштовна, у ній є реклама. Коли життя закінчаться, можна за бажання переглянути рекламу й продовжити — один раз за забіг.", "language": "Мова", "privacy": "Політика конфіденційності", "support": "Підтримка", "hero": ["Кандзі ще ніколи", "так не захоплювали"], "gates": ["Прочитайте кандзі,", "оберіть потрібні ворота"], "streak": ["Тримайте серію,", "до 3× більше балів"], "onigiri": ["Спіймайте оніґірі,", "поверніть життя"], "list": ["Стежте за прогресом", "у кожному кандзі"]},
+    th: {"own": "ไทย", "soon": "เร็ว ๆ นี้", "short": "คันจิไม่เคยสนุกเร้าใจขนาดนี้มาก่อน วิ่งผ่านประตูที่มีความหมายถูกต้อง", "hook": ["คันจิปรากฏขึ้น", "ประตูสามบานกำลังใกล้เข้ามา", "บานไหนมีความหมายที่ถูกต้อง?"], "about": "Kanji Run คือเกมวิ่งสำหรับฝึกคันจิภาษาญี่ปุ่น วิ่งไปตามถนนที่เต็มไปด้วยหิมะ เปลี่ยนเลน กระโดดข้ามถังไม้ เก็บเหรียญ แล้ววิ่งผ่านประตูที่มีคำตอบที่ถูกต้อง ทุกครั้งที่ตอบถูก คุณจะวิ่งเร็วขึ้นอีกนิด", "offline": "ไม่ต้องมีบัญชี และเล่นแบบออฟไลน์ได้", "ads": "เกมนี้เล่นฟรีและมีโฆษณา เมื่อชีวิตหมด คุณเลือกดูโฆษณาเพื่อวิ่งต่อได้ รอบละหนึ่งครั้ง", "language": "ภาษา", "privacy": "นโยบายความเป็นส่วนตัว", "support": "ความช่วยเหลือ", "hero": ["คันจิไม่เคย", "สนุกเร้าใจขนาดนี้มาก่อน"], "gates": ["อ่านคันจิ", "เลือกประตูที่ถูกต้อง"], "streak": ["ตอบถูกติดกัน", "รับคะแนนสูงสุด 3 เท่า"], "onigiri": ["คว้าโอนิกิริ", "รับชีวิตคืนมา"], "list": ["ดูความคืบหน้า", "ของคันจิทุกตัว"]},
+    ko: {"own": "한국어", "soon": "출시 예정", "short": "한자가 이렇게 짜릿한 적은 없었다. 올바른 뜻이 적힌 문으로 달려가세요.", "hook": ["한자가 나타납니다.", "문 세 개가 다가옵니다.", "올바른 뜻이 적힌 문은 어느 것일까요?"], "about": "Kanji Run은 달리면서 일본어 한자를 연습하는 러닝 게임입니다. 눈 덮인 거리를 달리며 좌우로 이동하고, 나무통을 뛰어넘고, 동전을 모으고, 정답이 적힌 문을 통과하세요. 정답을 맞힐 때마다 조금씩 더 빨라집니다.", "offline": "계정이 필요 없고 오프라인에서도 플레이 가능.", "ads": "무료 게임이며 광고가 나옵니다. 목숨이 모두 떨어졌을 때 원하면 광고를 보고 이어서 달릴 수 있으며, 한 판에 한 번만 가능합니다.", "language": "언어", "privacy": "개인정보 처리방침", "support": "고객 지원", "hero": ["한자가 이렇게", "짜릿한 적은 없었다"], "gates": ["한자를 읽고", "맞는 문을 고르세요"], "streak": ["연속 정답을 이어", "점수를 최대 3배로"], "onigiri": ["오니기리를 잡고", "목숨을 되찾으세요"], "list": ["한자마다", "진행도를 확인하세요"]},
+  };
+  const page = document.documentElement, all = (query) => document.querySelectorAll(query);
+
+  // The visitor's own store first and large. An iPad calls itself a Mac, but a Mac has no touch screen.
+  const agent = navigator.userAgent;
+  const phone = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1) ? 'ios'
+    : /Android/.test(agent) ? 'android' : '';
+  if (phone) {
+    const stores = document.querySelector('.stores');
+    stores.prepend(...stores.querySelectorAll('.' + phone));
+    for (const store of stores.querySelectorAll(`.store:not(.${phone})`)) store.classList.add('other');
+  }
+
+  function show(code) {
+    const t = texts[code];
+    page.lang = code;
+    for (const at of all('[data-text]')) at.textContent = t[at.dataset.text];
+    for (const at of all('[data-lines]')) [...at.children].forEach((line, i) => { line.textContent = t[at.dataset.lines][i]; });
+    for (const at of all('[data-shot]')) at.src = `assets/kanji-run/${code}-${at.dataset.shot}.webp`;
+    document.querySelector('meta[name=description]').content = t.short;
+    // The support page speaks English and, further down, Turkish.
+    document.getElementById('support').hash = code === 'tr' ? 'tr' : '';
+    select.value = code;
+  }
+
+  // #tr in the address asks for a language; otherwise the first of the browser's that we have.
+  const asked = () => location.hash.slice(1);
+  const wanted = () => [asked(), ...navigator.languages].map((name) => name.toLowerCase().split('-')[0].replace(/^in$/, 'id'))
+    .find((name) => Object.hasOwn(texts, name)) ?? 'en';
+  const select = document.getElementById('language');
+  for (const code in texts) {
+    const option = new Option(texts[code].own, code);
+    option.lang = code;
+    select.add(option);
+  }
+  select.closest('label').hidden = false;
+  select.onchange = () => { history.replaceState(null, '', '#' + select.value); show(select.value); };
+  addEventListener('hashchange', () => show(wanted()));
+  show(wanted());
+})();
+</script>
+</body>
+</html>
