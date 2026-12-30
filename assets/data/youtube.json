@@ -7,26 +7,26 @@
   },
   "videos": [
     {
+      "id": "VDprEq6NTD0",
+      "title": "Sıfırdan AI ile Kodlama #8: Uygulama çalışıyor ama kodu sağlam mı?",
+      "published": "2026-12-29T17:36:22+00:00",
+      "views": 264,
+      "url": "https://www.youtube.com/watch?v=VDprEq6NTD0"
+    },
+    {
       "id": "5cgAlBZ4-sQ",
       "title": "Sıfırdan AI ile Kodlama #7: Ajan \"bitti\" dedi, peki gerçekten bitti mi?",
       "published": "2026-12-28T08:14:04+00:00",
-      "views": 150,
+      "views": 297,
       "url": "https://www.youtube.com/watch?v=5cgAlBZ4-sQ"
     },
     {
       "id": "XhZOIV9luNY",
       "title": "Sıfırdan AI ile Kodlama #6: Üç ajan aynı projede nasıl çakışmadan çalışır?",
       "published": "2026-12-28T08:14:01+00:00",
-      "views": 108,
+      "views": 380,
       "url": "https://www.youtube.com/watch?v=XhZOIV9luNY"
-    },
-    {
-      "id": "mFJztE_QgRc",
-      "title": "Sıfırdan AI ile Kodlama #5: 11 işi ajana hangi sırayla vermeli?",
-      "published": "2026-12-28T08:13:57+00:00",
-      "views": 78,
-      "url": "https://www.youtube.com/watch?v=mFJztE_QgRc"
     }
   ],
-  "updated": "2026-12-28T21:14:37Z"
+  "updated": "2026-12-30T14:19:39Z"
 }
