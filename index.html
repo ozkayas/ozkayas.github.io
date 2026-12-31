@@ -47,6 +47,12 @@
 
   <!-- Custom CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    .interest-tile{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:12px 7px 10px;border-radius:6px;color:#fff;text-align:center;font-size:11px;line-height:1.25;font-weight:600}
+    .interest-tile small{display:block;margin-top:3px;font-size:11px;font-weight:400;opacity:.85}
+    .interest-link{transition:transform .2s}
+    .interest-link:hover{transform:translateY(-3px)}
+  </style>
 </head>
 
 <body class="font-sans text-slate-700 bg-white antialiased">
@@ -748,21 +754,35 @@
     <section id="interests" class="py-16 bg-slate-50/50">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <h2 class="text-2xl font-bold text-slate-900 mb-2" data-en="Interests & Passions" data-tr="İlgi Alanları">Interests & Passions</h2>
-        <p class="text-slate-500 mb-10" data-en="Beyond engineering, here are some areas I'm deeply passionate about" data-tr="Mühendisliğin ötesinde, tutku duyduğum bazı alanlar">Beyond engineering, here are some areas I'm deeply passionate about</p>
+        <p class="text-slate-500 mb-10" data-en="What I read, what I study and what I play" data-tr="Okuduklarım, aldığım eğitimler ve çaldığım müzik">What I read, what I study and what I play</p>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
           <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
             <div class="p-6 rounded-xl border border-slate-200/80 bg-white text-center shadow-sm">
               <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
-              <h3 class="font-semibold text-slate-900" data-en="Technical Reading & Sci-Fi" data-tr="Teknik Okuma & Bilim Kurgu">Technical Reading & Sci-Fi</h3>
-              <p class="text-sm text-slate-500 mt-2" data-en="Passionate about systems architecture books, Japanese literature, and science fiction" data-tr="Yazılım mimarisi kitapları, Japon edebiyatı ve bilim kurgu okumaya tutkulu">Passionate about systems architecture books, Japanese literature, and science fiction</p>
+              <h3 class="font-semibold text-slate-900" data-en="Books" data-tr="Kitaplar">Books</h3>
+              <p class="text-sm text-slate-500 mt-2" data-en="Software design and engineering books I've read" data-tr="Okuduğum yazılım tasarımı ve mühendislik kitapları">Software design and engineering books I've read</p>
+              <div class="mt-4" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+                <a href="https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF" target="_blank" rel="noopener" aria-label="System Design Interview" class="interest-tile interest-link" style="aspect-ratio:2/3;background:linear-gradient(160deg,#1d4ed8,#0f2a6b);box-shadow:inset 4px 0 0 rgba(0,0,0,.25)"><svg style="width:24px;height:24px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><span>System Design Interview</span></a>
+                <a href="https://www.amazon.com/Street-Coder-rules-break-them/dp/1617298379" target="_blank" rel="noopener" aria-label="Street Coder" class="interest-tile interest-link" style="aspect-ratio:2/3;background:linear-gradient(160deg,#c2410c,#5f1f08);box-shadow:inset 4px 0 0 rgba(0,0,0,.25)"><svg style="width:24px;height:24px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Street Coder</span></a>
+                <a href="https://www.kodeco.com/books/real-world-flutter-by-tutorials" target="_blank" rel="noopener" aria-label="Real-World Flutter" class="interest-tile interest-link" style="aspect-ratio:2/3;background:linear-gradient(160deg,#0e7490,#083a4a);box-shadow:inset 4px 0 0 rgba(0,0,0,.25)"><svg style="width:24px;height:24px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10v20H7zM11 19h2M10 6h4M10 9h4"/></svg><span>Real-World Flutter</span></a>
+                <div class="interest-tile" style="aspect-ratio:2/3;background:linear-gradient(160deg,#7c2d12,#3b1408);box-shadow:inset 4px 0 0 rgba(0,0,0,.25)"><svg style="width:24px;height:24px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L14 10M12 4l8 8-3 3-8-8zM4 20l2 1"/></svg><span>The Pragmatic Programmer</span></div>
+                <div class="interest-tile" style="aspect-ratio:2/3;background:linear-gradient(160deg,#6d28d9,#35106e);box-shadow:inset 4px 0 0 rgba(0,0,0,.25)"><svg style="width:24px;height:24px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM17.500 14l3.500 7h-7z"/></svg><span>Head First Design Patterns</span></div>
+                <div class="interest-tile" style="aspect-ratio:2/3;background:linear-gradient(160deg,#047857,#04372a);box-shadow:inset 4px 0 0 rgba(0,0,0,.25)"><svg style="width:24px;height:24px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM12 12l8-4.500M12 12v9M12 12L4 7.500"/></svg><span>Head First OOA&amp;D</span></div>
+              </div>
             </div>
           </div>
           <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
             <div class="p-6 rounded-xl border border-slate-200/80 bg-white text-center shadow-sm">
-              <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z"/></svg>
-              <h3 class="font-semibold text-slate-900" data-en="Photography" data-tr="Fotoğraf">Photography</h3>
-              <p class="text-sm text-slate-500 mt-2" data-en="Street and travel photography capturing cityscapes and cultural moments" data-tr="Şehir manzaralarını ve kültürel anları yakalayan sokak ve seyahat fotoğrafçılığı">Street and travel photography capturing cityscapes and cultural moments</p>
+              <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4L2 9l10 5 10-5-10-5zM6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></svg>
+              <h3 class="font-semibold text-slate-900" data-en="Courses" data-tr="Eğitimler">Courses</h3>
+              <p class="text-sm text-slate-500 mt-2" data-en="From computer science basics to AI agents" data-tr="Bilgisayar bilimi temellerinden AI ajanlarına">From computer science basics to AI agents</p>
+              <div class="mt-4" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+                <a href="https://www.aihero.dev/" target="_blank" rel="noopener" aria-label="AI Coding Crash Course, Matt Pocock" class="interest-tile interest-link" style="aspect-ratio:1/1;background:linear-gradient(160deg,#be185d,#5b0c2e)"><svg style="width:28px;height:28px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM7 9l3 3-3 3M12 15h5"/></svg><span>AI Coding Crash Course<small>Matt Pocock</small></span></a>
+                <a href="https://learn.microsoft.com/en-us/shows/ai-agents-for-beginners/what-are-ai-agents" target="_blank" rel="noopener" aria-label="AI Agents for Beginners, Microsoft" class="interest-tile interest-link" style="aspect-ratio:1/1;background:linear-gradient(160deg,#0369a1,#082f49)"><svg style="width:28px;height:28px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v11H5zM12 8V4M9 13h.01M15 13h.01M9 16h6M2 12v4M22 12v4"/></svg><span>AI Agents for Beginners<small>Microsoft</small></span></a>
+                <a href="https://www.coursera.org/learn/algorithms-part1" target="_blank" rel="noopener" aria-label="Algorithms, Part I, Princeton" class="interest-tile interest-link" style="aspect-ratio:1/1;background:linear-gradient(160deg,#c2620a,#5c2c05)"><svg style="width:28px;height:28px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v0M12 6L6 11M12 6l6 5M6 13l-3 5M6 13l3 5M18 13v5M12 4.500a1.500 1.500 0 110 .01M6 12h.01M18 12h.01M3 19h.01M9 19h.01M18 19h.01"/></svg><span>Algorithms, Part I<small>Princeton</small></span></a>
+                <a href="https://www.edx.org/course/introduction-computer-science-harvardx-cs50x" target="_blank" rel="noopener" aria-label="CS50, Harvard" class="interest-tile interest-link" style="aspect-ratio:1/1;background:linear-gradient(160deg,#991b1b,#450a0a)"><svg style="width:28px;height:28px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>CS50<small>Harvard</small></span></a>
+              </div>
             </div>
           </div>
           <div class="animate-on-scroll opacity-0 translate-y-4 transition-all duration-500">
@@ -770,6 +790,12 @@
               <svg class="w-8 h-8 mx-auto text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 9l10.5-3m0 6.553v3.75a2.25 2.25 0 01-1.632 2.163l-1.32.377a1.803 1.803 0 11-.99-3.467l2.31-.66a2.25 2.25 0 001.632-2.163zm0 0V2.25L9 5.25v10.303m0 0v3.75a2.25 2.25 0 01-1.632 2.163l-1.32.377a1.803 1.803 0 01-.99-3.467l2.31-.66A2.25 2.25 0 009 15.553z"/></svg>
               <h3 class="font-semibold text-slate-900" data-en="Music & Coding Content" data-tr="Müzik & Kod İçerikleri">Music & Coding Content</h3>
               <p class="text-sm text-slate-500 mt-2" data-en="Playing the saz and guitar, and producing developer tutorials on YouTube (@suat.ozkaya, 12k+ subs)" data-tr="Saz ve gitar çalmak, YouTube'da (@suat.ozkaya, 12k+ abone) yazılım eğitim içerikleri üretmek">Playing the saz and guitar, and producing developer tutorials on YouTube (@suat.ozkaya, 12k+ subs)</p>
+              <a href="https://www.youtube.com/watch?v=stehX6JeeOY" target="_blank" rel="noopener" aria-label="Hangimiz Sevmedik (saz)" class="interest-link mt-4" style="display:block;position:relative;border-radius:8px;overflow:hidden">
+                <img src="assets/img/saz-hangimiz-sevmedik.jpg" alt="Suat playing the saz" loading="lazy" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover">
+                <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><svg style="width:48px;height:48px" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="rgba(0,0,0,.6)"/><path d="M19 15l15 9-15 9z" fill="#fff"/></svg></span>
+              </a>
+              <p class="text-sm text-slate-500 mt-2">Hangimiz Sevmedik</p>
+              <a href="https://www.youtube.com/@sozkaya" target="_blank" rel="noopener" class="inline-block text-sm text-accent hover:text-blue-700 mt-2 transition-colors" data-en="All saz videos →" data-tr="Tüm saz videoları →">All saz videos →</a>
             </div>
           </div>
         </div>
