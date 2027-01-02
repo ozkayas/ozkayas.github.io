@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "on": true,
+  "ios": "https://apps.apple.com/app/id6758251118",
+  "android": "https://play.google.com/store/apps/details?id=dev.suat.jlptbites",
+  "picture": "https://suat.dev/kanji-run-ad/samurai-1.webp",
+  "texts": {
+    "en": {"label": "Ad", "name": "KensAI", "line": "Kanji here, the rest of Japanese in KensAI.", "button": "Free download"},
+    "tr": {"label": "Reklam", "name": "KensAI", "line": "Kanji burada, Japoncanın gerisi KensAI’de.", "button": "Ücretsiz indir"},
+    "de": {"label": "Werbung", "name": "KensAI", "line": "Kanji hier, das übrige Japanisch in KensAI.", "button": "Gratis laden"},
+    "fr": {"label": "Publicité", "name": "KensAI", "line": "Les kanjis ici, le reste du japonais dans KensAI.", "button": "Télécharger gratuitement"},
+    "es": {"label": "Publicidad", "name": "KensAI", "line": "Los kanjis aquí, el resto del japonés en KensAI.", "button": "Descargar gratis"},
+    "ko": {"label": "광고", "name": "KensAI", "line": "한자는 여기서,\n나머지는 KensAI에서.", "button": "무료 다운로드"}
+  }
+}
